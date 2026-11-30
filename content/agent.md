@@ -814,6 +814,64 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 </div>
 
 <div class="faq-list">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.xomaps.com/agent.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "自研底座和企业级智能体平台怎么选？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按数据敏感度、部署形态与场景深度选：数据敏感、私有化、深度定制选自研底座；全员普及、轻场景、快速起步选企业级智能体平台。两者可组合——平台做普及与轻场景，自研底座承载核心业务，信朴科技的交付方法论在两种底座上一致。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "定制一个 Agent 需要多久？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按场景复杂度而定，通常数周内完成原型与试点；复杂场景可分期建设，先从高价值场景切入。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "没有数据 / 知识库能建吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。可先建设企业知识库，信朴科技协助梳理企业资料、SOP 与问答；知识越全，Agent 越准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "建好之后谁来维护？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "交付包含培训交接与陪跑，企业团队可自行更新知识、迭代提示词；需要时也可购买持续的运营支持。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "和买现成的 Agent 有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "现成工具解决通用问题；信朴科技的定制 Agent围绕真实业务设计，与企业知识库、流程打通，并由 FDE 现场共创保证落地。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "与 AI 落地服务是什么关系？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agent 定制是 AI 落地服务中的核心环节——两者可组合采购，配合企业知识库建设、培训与咨询，形成完整闭环。"
+      }
+    }
+  ]
+}
+</script>
+
 <details class="faq-item" open>
 <summary class="faq-q">自研底座和企业级智能体平台怎么选？</summary>
 <div class="faq-a">

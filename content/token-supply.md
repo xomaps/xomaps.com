@@ -252,6 +252,48 @@ section{padding:56px 0}
 </div>
 
 <div class="faq-list">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.xomaps.com/token-supply.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "哪些能力可以通过 OpenAPI 调用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "核心业务能力均以标准接口开放，包括资源管理、订单流程、状态流转与统计报表的读写。交付时提供接口文档、联调环境与技术支持；具体开放范围以商务确认为准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "MCP 接入适合什么场景？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "适合企业已建设或计划建设 AI Agent 体系的场景：智能助手通过 MCP 协议直接调用产品能力完成查询与操作，业务系统成为企业 AI 体系的一部分，避免为每个 Agent 单独开发适配。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "企业内网环境能否部署与接入？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。私有化部署支持企业自有或独享环境，接口与鉴权方式可按内网安全规范调整（IP 白名单、专有网关、定制鉴权头等），满足内网审计与数据流转边界要求。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "通过云市场或企业微信购买有什么不同？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "产品能力完全一致，差别在采购与入口：云市场走企业既有云支出结算流程；企业微信应用在工作台直接进入、与组织架构权限打通。也可以直接与商务签约采购。"
+      }
+    }
+  ]
+}
+</script>
+
 <details class="faq-item reveal">
 <summary>哪些能力可以通过 OpenAPI 调用？</summary>
 <div class="faq-a">核心业务能力均以标准接口开放，包括资源管理、订单流程、状态流转与统计报表的读写。交付时提供<strong>接口文档、联调环境与技术支持</strong>；具体开放范围以商务确认为准。</div>

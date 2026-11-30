@@ -758,6 +758,56 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 </div>
 
 <div class="faq-list">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.xomaps.com/ai-training.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "线上培训与线下课程怎么选？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可按企业阶段自由组合：线上打基础、线下出深度。启蒙普及期可先用线上课程快速上手，深化应用期再用定制训练营与线下模块体系化提升。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "多少人可以开课？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "线下训练营按企业实际规模定制；线上课程可覆盖全员普及，具体开课规模与安排可与商务团队沟通确认。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "课程会结合我们自身业务吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。方案 A 企业定制训练营会先诊断、后定制，围绕真实业务设计课程与练习任务；也可结合客户材料沉淀岗位提示词模板。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "培训之后有人跟进吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有。按项目约定提供课后答疑、场景辅导与落地陪跑；培训成果还可无缝衔接知识库建设、Agent 定制与企业 AI 咨询。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "与市面上 AI 课程有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "市面课程多停留在「教工具」；信朴科技提供的是分层培训 + 场景实操 + 课后陪跑的完整体系，课程内容与业务场景结合，并有 FDE 与咨询团队做落地支撑。"
+      }
+    }
+  ]
+}
+</script>
+
 <details class="faq-item" open>
 <summary class="faq-q">线上培训与线下课程怎么选？</summary>
 <div class="faq-a">
