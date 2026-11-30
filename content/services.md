@@ -149,7 +149,7 @@ transform:translateY(-8px);
 .p-ai-transformation{--c:#6d28d9}
 .p-agent-custom{--c:#d9480f}
 .p-token-supply{--c:#16a34a}
-.p-workbuddy-training{--c:#dc2626}
+.p-licensing{--c:#dc2626}
 
 /* 筛选隐藏动画 */
 .product.hide{opacity:0;transform:scale(.94) translateY(12px);pointer-events:none}
@@ -302,9 +302,9 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <header class="hero" id="top">
 <div class="wrap">
 <div class="hero-inner">
-<div class="hero-eyebrow reveal"><span class="line"></span>自研软件产品产权自有 · 企业 AI 能力建设落地</div>
-<h1 class="reveal reveal-d1">七大产品，<br>让 <span class="em">AI 真正落地</span> 为生产力</h1>
-<p class="sub reveal reveal-d2">从基础设施到战略咨询，从工具供给到人才赋能——信朴科技的产品体系覆盖企业 AI 全生命周期，独立或组合采购，按需匹配。</p>
+<div class="hero-eyebrow reveal"><span class="line"></span>软件 ISV · 自研软件产品产权自有 · 按需求交付</div>
+<h1 class="reveal reveal-d1">自研产品与 AI 服务，<br>一个供应商 <span class="em">全部配齐</span></h1>
+<p class="sub reveal reveal-d2">从自研软件产品的授权订阅与私有化交付，到 AI 落地、Agent 定制与研发培训——信朴科技以软件 ISV 为根基延伸 AI 服务，独立或组合采购，按需匹配。</p>
 <div class="hero-metrics reveal reveal-d3">
 <div class="hero-metric">
 <div class="num">7<span class="unit">款产品</span></div>
@@ -333,13 +333,12 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="cat-head reveal">
 <div>
 <div class="sec-eyebrow"><span class="dot"></span>PRODUCT CATALOG · 产品目录</div>
-<h2 class="sec-title">七大产品矩阵</h2>
+<h2 class="sec-title">产品与服务矩阵</h2>
 </div>
 <div class="cat-filter">
 <button class="active" data-filter="all">全部</button>
 <button data-filter="ai">AI 系列</button>
 <button data-filter="cloud">云与基建</button>
-<button data-filter="training">培训赋能</button>
 </div>
 </div>
 
@@ -357,12 +356,12 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-body">
 <h3 class="prod-name">AI 提效</h3>
 <span class="prod-name-en">AI Efficiency</span>
-<p class="prod-desc">学·用·建·管一站式闭环，让人会用 AI、让模型用得省、让场景真落地、让投入沉淀为资产。</p>
+<p class="prod-desc">自研系统承载业务全流程，AI 助理进入销售与运营日常。让工具落在真实工作流，而不是停留在演示里。</p>
 <div class="prod-tags">
-<span>企业 AI 培训</span>
-<span>Token 成本优化</span>
+<span>业务流程线上化</span>
+<span>AI 助理</span>
 <span>Agent 定制</span>
-<span>AI 咨询</span>
+<span>落地陪跑</span>
 </div>
 <a href="/ai-efficiency.html" class="prod-link">
 <span>查看产品详情</span>
@@ -409,7 +408,7 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-body">
 <h3 class="prod-name">AI 落地</h3>
 <span class="prod-name-en">AI Implementation</span>
-<p class="prod-desc">五步法交付：场景定义 → 知识流程 → 原型 → 测试试点 → 推广交接。让 AI 从概念变成生产力。</p>
+<p class="prod-desc">五步推进：需求定义 → 知识准备 → 原型验证 → 试点运行 → 推广交接。让 AI 从概念变成生产力。</p>
 <div class="prod-tags">
 <span>场景诊断</span>
 <span>知识流程</span>
@@ -473,23 +472,23 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 </div>
 </article>
 
-<!-- 6. Token供应 -->
+<!-- 6. 开放接口与生态接入 -->
 <article class="product p-token-supply reveal reveal-d5" data-cat="cloud">
 <div class="prod-bar"></div>
 <div class="prod-img">
-<span class="prod-cat">AI · 资源</span>
+<span class="prod-cat">开放 · 生态</span>
 <span class="prod-num">06</span>
-<img src="/assets/img/20260814/ban1.png" alt="Token供应" loading="lazy">
+<img src="/assets/img/20260814/ban1.png" alt="开放接口与生态接入" loading="lazy">
 </div>
 <div class="prod-body">
-<h3 class="prod-name">Token 供应</h3>
-<span class="prod-name-en">Token Supply</span>
-<p class="prod-desc">GPT、Gemini 等主流模型用量供应。WorkBuddy 50 席以上赠 2000 元兑换券，用量约官网 45 折。</p>
+<h3 class="prod-name">开放接口与生态接入</h3>
+<span class="prod-name-en">OpenAPI · MCP · Ecosystem</span>
+<p class="prod-desc">自研软件产品提供标准 OpenAPI 与 MCP 协议接入，对接财务、OA、ERP 与自建中台；上架云市场与企业微信应用市场。</p>
 <div class="prod-tags">
-<span>主流模型</span>
-<span>45 折成本</span>
-<span>用量监控</span>
-<span>兑换券</span>
+<span>OpenAPI</span>
+<span>MCP 协议</span>
+<span>云市场上架</span>
+<span>企微应用上架</span>
 </div>
 <a href="/token-supply.html" class="prod-link">
 <span>查看产品详情</span>
@@ -498,25 +497,25 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 </div>
 </article>
 
-<!-- 7. WorkBuddy培训 -->
-<article class="product p-workbuddy-training reveal reveal-d6" data-cat="training">
+<!-- 7. 软件授权与订阅 -->
+<article class="product p-licensing reveal reveal-d6" data-cat="cloud">
 <div class="prod-bar"></div>
 <div class="prod-img">
-<span class="prod-cat">AI · 培训</span>
+<span class="prod-cat">授权 · 订阅</span>
 <span class="prod-num">07</span>
-<img src="/assets/img/20260814/ban2.png" alt="WorkBuddy培训" loading="lazy">
+<img src="/assets/img/20260814/ban2.png" alt="软件授权与订阅" loading="lazy">
 </div>
 <div class="prod-body">
-<h3 class="prod-name">WorkBuddy 培训</h3>
-<span class="prod-name-en">WorkBuddy Training</span>
-<p class="prod-desc">企业 AI 培训平台：线上 Prompt 工程 + 线下七大模块。方案 A 诊断式定制训练营、方案 B 标准化课程包。</p>
+<h3 class="prod-name">软件授权与订阅</h3>
+<span class="prod-name-en">Licensing &amp; Subscription</span>
+<p class="prod-desc">SaaS 按年订阅，私有化为一次授权加年度维保。按席位、业务规模与启用模块组合计价，报价透明、版本持续升级。</p>
 <div class="prod-tags">
-<span>线上+线下</span>
-<span>七大模块</span>
-<span>定制训练营</span>
-<span>50 席起购</span>
+<span>按年订阅</span>
+<span>一次授权</span>
+<span>年度维保</span>
+<span>版本升级</span>
 </div>
-<a href="/workbuddy-training.html" class="prod-link">
+<a href="/licensing.html" class="prod-link">
 <span>查看产品详情</span>
 <span class="arrow">了解 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a>
@@ -532,14 +531,14 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="wrap">
 <div class="loop-head reveal sec-head">
 <div class="sec-eyebrow"><span class="dot"></span>SERVICE LOOP · 服务闭环</div>
-<h2 class="sec-title">学 · 用 · 建 · 管，<span class="em">能力沉淀为资产</span></h2>
-<p class="sec-sub">四个阶段循环递进，让每一次投入都转化为企业可复用的 AI 能力。</p>
+<h2 class="sec-title">方向 · 人 · 工具 · 价值，<span class="em">能力沉淀为资产</span></h2>
+<p class="sec-sub">四个阶段循环递进，让每一次投入都转化为企业可复用的业务能力。</p>
 </div>
 <div class="loop">
-<div class="loop-step reveal"><div class="loop-circle"><span class="step-num">STEP 01</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h4>学 · 会用 AI</h4><p>WorkBuddy 培训与 Prompt 工程</p></div>
-<div class="loop-step reveal reveal-d1"><div class="loop-circle"><span class="step-num">STEP 02</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div><h4>用 · 用得省</h4><p>Token 供应，约官网 45 折</p></div>
-<div class="loop-step reveal reveal-d2"><div class="loop-circle"><span class="step-num">STEP 03</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg></div><h4>建 · 真落地</h4><p>Agent 定制与 FDE 共创</p></div>
-<div class="loop-step reveal reveal-d3"><div class="loop-circle"><span class="step-num">STEP 04</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.8 1 6.5 2.6M21 3v6h-6"/></svg></div><h4>管 · 沉淀资产</h4><p>AI 咨询与内化体系</p></div>
+<div class="loop-step reveal"><div class="loop-circle"><span class="step-num">STEP 01</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h4>方向 · 定路径</h4><p>场景诊断与落地咨询，先看清再投入</p></div>
+<div class="loop-step reveal reveal-d1"><div class="loop-circle"><span class="step-num">STEP 02</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div><h4>人 · 会使用</h4><p>分层实操培训，方法变成岗位能力</p></div>
+<div class="loop-step reveal reveal-d2"><div class="loop-circle"><span class="step-num">STEP 03</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg></div><h4>工具 · 真落地</h4><p>自研产品承载场景，Agent 定制与 FDE 共创</p></div>
+<div class="loop-step reveal reveal-d3"><div class="loop-circle"><span class="step-num">STEP 04</span><svg class="step-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.8 1 6.5 2.6M21 3v6h-6"/></svg></div><h4>价值 · 沉淀资产</h4><p>知识库、流程与组织机制固化，能力自主演进</p></div>
 </div>
 </div>
 </section>
@@ -567,8 +566,8 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <tbody>
 <tr>
 <td>AI 提效</td>
-<td>学·用·建·管一站式闭环</td>
-<td>不知从何开始，需要整体方案</td>
+<td>自研系统进入日常流程</td>
+<td>业务流程散乱、工具停留在演示</td>
 <td><span class="tag-cell tag-yes">全阶段</span></td>
 <td>组合采购</td>
 <td>按需确认</td>
@@ -606,20 +605,20 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <td>按需确认</td>
 </tr>
 <tr>
-<td>Token 供应</td>
-<td>主流模型用量与成本优化</td>
-<td>模型用量大、成本高</td>
+<td>开放接口与生态接入</td>
+<td>OpenAPI · MCP · 云市场生态</td>
+<td>自研系统与企业 IT 版图割裂</td>
 <td><span class="tag-cell tag-yes">全阶段</span></td>
 <td>独立采购</td>
-<td>WorkBuddy 50 席</td>
+<td>按需确认</td>
 </tr>
 <tr>
-<td>WorkBuddy 培训</td>
-<td>线上+线下 AI 能力培训</td>
-<td>员工不会用、用不好 AI</td>
-<td><span class="tag-cell tag-yes">启蒙阶段</span></td>
+<td>软件授权与订阅</td>
+<td>按规模计价的授权与订阅</td>
+<td>软件采购与升级路径不透明</td>
+<td><span class="tag-cell tag-yes">全阶段</span></td>
 <td>独立采购</td>
-<td>50 席起购</td>
+<td>按需确认</td>
 </tr>
 </tbody>
 </table>
@@ -627,48 +626,48 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 </div>
 </section>
 
-<!-- 客户墙 -->
+<!-- 可服务行业 -->
 <section class="clients-section" id="clients">
 <div class="wrap">
 <div class="clients-head reveal sec-head">
-<div class="sec-eyebrow"><span class="dot"></span>TRUSTED BY · 合作客户</div>
-<h2 class="sec-title">多行业企业的<span class="em">共同选择</span></h2>
-<p class="sec-sub">从新能源汽车到金融科技，信朴科技的合作实践覆盖制造、服务与科技专业服务行业。</p>
+<div class="sec-eyebrow"><span class="dot"></span>INDUSTRY COVERAGE · 可服务行业</div>
+<h2 class="sec-title">可服务的<span class="em">行业方向</span></h2>
+<p class="sec-sub">从新能源汽车到金融科技，以下为信朴科技可服务的行业方向，具体方案按客户业务场景定制。</p>
 </div>
 </div>
 <div class="clients-marquee-wrap reveal reveal-d1">
 <div class="clients-marquee" id="clientsMarquee">
 <div class="marquee-track">
-<div class="client-chip"><span class="logo-mono">车</span><div class="name">某新能源汽车企业</div><div class="industry">新能源汽车</div></div>
-<div class="client-chip"><span class="logo-mono">行</span><div class="name">某智慧出行平台</div><div class="industry">出行平台</div></div>
-<div class="client-chip"><span class="logo-mono">装</span><div class="name">某装备制造企业</div><div class="industry">装备制造</div></div>
-<div class="client-chip"><span class="logo-mono">芯</span><div class="name">某半导体企业</div><div class="industry">半导体</div></div>
-<div class="client-chip"><span class="logo-mono">邮</span><div class="name">某邮政物流企业</div><div class="industry">邮政服务</div></div>
-<div class="client-chip"><span class="logo-mono">游</span><div class="name">某游戏研发企业</div><div class="industry">游戏</div></div>
-<div class="client-chip"><span class="logo-mono">教</span><div class="name">某教育科技企业</div><div class="industry">教育科技</div></div>
-<div class="client-chip"><span class="logo-mono">电</span><div class="name">某工业电子企业</div><div class="industry">工业电子</div></div>
-<div class="client-chip"><span class="logo-mono">岩</span><div class="name">某运动连锁品牌</div><div class="industry">运动休闲</div></div>
-<div class="client-chip"><span class="logo-mono">服</span><div class="name">某企业服务平台</div><div class="industry">企业服务 SaaS</div></div>
-<div class="client-chip"><span class="logo-mono">人</span><div class="name">某人力资源机构</div><div class="industry">人力资源</div></div>
-<div class="client-chip"><span class="logo-mono">建</span><div class="name">某建材陶瓷企业</div><div class="industry">建材陶瓷</div></div>
-<div class="client-chip"><span class="logo-mono">产</span><div class="name">某知识产权机构</div><div class="industry">知识产权</div></div>
-<div class="client-chip"><span class="logo-mono">金</span><div class="name">某金融科技企业</div><div class="industry">金融科技</div></div>
+<div class="client-chip"><span class="logo-mono">车</span><div class="name">新能源汽车</div></div>
+<div class="client-chip"><span class="logo-mono">行</span><div class="name">出行平台</div></div>
+<div class="client-chip"><span class="logo-mono">装</span><div class="name">装备制造</div></div>
+<div class="client-chip"><span class="logo-mono">芯</span><div class="name">半导体</div></div>
+<div class="client-chip"><span class="logo-mono">邮</span><div class="name">邮政服务</div></div>
+<div class="client-chip"><span class="logo-mono">游</span><div class="name">游戏</div></div>
+<div class="client-chip"><span class="logo-mono">教</span><div class="name">教育科技</div></div>
+<div class="client-chip"><span class="logo-mono">电</span><div class="name">工业电子</div></div>
+<div class="client-chip"><span class="logo-mono">岩</span><div class="name">运动休闲</div></div>
+<div class="client-chip"><span class="logo-mono">服</span><div class="name">企业服务 SaaS</div></div>
+<div class="client-chip"><span class="logo-mono">人</span><div class="name">人力资源</div></div>
+<div class="client-chip"><span class="logo-mono">建</span><div class="name">建材陶瓷</div></div>
+<div class="client-chip"><span class="logo-mono">产</span><div class="name">知识产权</div></div>
+<div class="client-chip"><span class="logo-mono">金</span><div class="name">金融科技</div></div>
 </div>
 <div class="marquee-track" aria-hidden="true">
-<div class="client-chip"><span class="logo-mono">车</span><div class="name">某新能源汽车企业</div><div class="industry">新能源汽车</div></div>
-<div class="client-chip"><span class="logo-mono">行</span><div class="name">某智慧出行平台</div><div class="industry">出行平台</div></div>
-<div class="client-chip"><span class="logo-mono">装</span><div class="name">某装备制造企业</div><div class="industry">装备制造</div></div>
-<div class="client-chip"><span class="logo-mono">芯</span><div class="name">某半导体企业</div><div class="industry">半导体</div></div>
-<div class="client-chip"><span class="logo-mono">邮</span><div class="name">某邮政物流企业</div><div class="industry">邮政服务</div></div>
-<div class="client-chip"><span class="logo-mono">游</span><div class="name">某游戏研发企业</div><div class="industry">游戏</div></div>
-<div class="client-chip"><span class="logo-mono">教</span><div class="name">某教育科技企业</div><div class="industry">教育科技</div></div>
-<div class="client-chip"><span class="logo-mono">电</span><div class="name">某工业电子企业</div><div class="industry">工业电子</div></div>
-<div class="client-chip"><span class="logo-mono">岩</span><div class="name">某运动连锁品牌</div><div class="industry">运动休闲</div></div>
-<div class="client-chip"><span class="logo-mono">服</span><div class="name">某企业服务平台</div><div class="industry">企业服务 SaaS</div></div>
-<div class="client-chip"><span class="logo-mono">人</span><div class="name">某人力资源机构</div><div class="industry">人力资源</div></div>
-<div class="client-chip"><span class="logo-mono">建</span><div class="name">某建材陶瓷企业</div><div class="industry">建材陶瓷</div></div>
-<div class="client-chip"><span class="logo-mono">产</span><div class="name">某知识产权机构</div><div class="industry">知识产权</div></div>
-<div class="client-chip"><span class="logo-mono">金</span><div class="name">某金融科技企业</div><div class="industry">金融科技</div></div>
+<div class="client-chip"><span class="logo-mono">车</span><div class="name">新能源汽车</div></div>
+<div class="client-chip"><span class="logo-mono">行</span><div class="name">出行平台</div></div>
+<div class="client-chip"><span class="logo-mono">装</span><div class="name">装备制造</div></div>
+<div class="client-chip"><span class="logo-mono">芯</span><div class="name">半导体</div></div>
+<div class="client-chip"><span class="logo-mono">邮</span><div class="name">邮政服务</div></div>
+<div class="client-chip"><span class="logo-mono">游</span><div class="name">游戏</div></div>
+<div class="client-chip"><span class="logo-mono">教</span><div class="name">教育科技</div></div>
+<div class="client-chip"><span class="logo-mono">电</span><div class="name">工业电子</div></div>
+<div class="client-chip"><span class="logo-mono">岩</span><div class="name">运动休闲</div></div>
+<div class="client-chip"><span class="logo-mono">服</span><div class="name">企业服务 SaaS</div></div>
+<div class="client-chip"><span class="logo-mono">人</span><div class="name">人力资源</div></div>
+<div class="client-chip"><span class="logo-mono">建</span><div class="name">建材陶瓷</div></div>
+<div class="client-chip"><span class="logo-mono">产</span><div class="name">知识产权</div></div>
+<div class="client-chip"><span class="logo-mono">金</span><div class="name">金融科技</div></div>
 </div>
 </div>
 </div>

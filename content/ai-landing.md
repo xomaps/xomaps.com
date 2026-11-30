@@ -345,7 +345,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <!-- ══════════ 服务对象 ══════════ -->
 <section class="audience">
 <div class="wrap">
-<div class="audience-label">服务已覆盖</div>
+<div class="audience-label">可服务行业</div>
 <div class="audience-tags">
 <span>国有企业</span><span>民营集团</span><span>新能源汽车</span><span>智慧出行</span>
 <span>装备制造</span><span>半导体芯片</span><span>邮政物流</span><span>建材家居</span>
@@ -460,29 +460,29 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">LANDING LOOP</div>
-<h2 class="sec-title">从场景到交接，<span class="em">五步法跑通 AI 落地闭环</span></h2>
-<p class="sec-desc">围绕「场景定义、知识流程、原型开发、测试试点、推广交接」，把每个环节的抓手讲清楚——这正是企业 AI 落地要的体系化、可执行。</p>
+<h2 class="sec-title">从需求到交接，<span class="em">五步推进跑通落地闭环</span></h2>
+<p class="sec-desc">围绕「需求定义、知识准备、原型验证、试点运行、推广交接」五个环节推进，每一步都有明确的输入与验收标准。</p>
 </div>
 
 <div class="flow">
 <div class="flow-step">
 <div class="flow-num">01</div>
-<h4>场景定义</h4>
+<h4>需求定义</h4>
 <p>明确目标用户、业务任务、输入资料与预期输出</p>
 </div>
 <div class="flow-step">
 <div class="flow-num">02</div>
-<h4>知识流程</h4>
+<h4>知识准备</h4>
 <p>梳理企业资料、业务规则、SOP 与权限审核节点</p>
 </div>
 <div class="flow-step">
 <div class="flow-num">03</div>
-<h4>原型开发</h4>
+<h4>原型验证</h4>
 <p>搭建可验证的 Agent 或流程原型，先解决一个完整问题</p>
 </div>
 <div class="flow-step">
 <div class="flow-num">04</div>
-<h4>测试试点</h4>
+<h4>试点运行</h4>
 <p>用真实任务验证准确性、稳定性与可用性</p>
 </div>
 <div class="flow-step">
@@ -768,8 +768,8 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">WHY XOMAPS<sup></sup></div>
-<h2 class="sec-title">既是落地服务商，<span class="em">也是 AI 落地亲历者</span></h2>
-<p class="sec-desc">信朴科技不止于做演示——业务起点、真实材料、FDE 驻场、全链路承接，让 AI 真正落进业务流程。</p>
+<h2 class="sec-title">自研系统的日常运营者，<span class="em">客户落地的同行者</span></h2>
+<p class="sec-desc">自研产品每天在自己业务里真实运行——从业务切入、真实验证到 FDE 驻场与全链路承接。</p>
 </div>
 
 <div class="why-grid">
@@ -777,15 +777,15 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="why-icon">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
 </div>
-<h4>业务起点</h4>
-<p>更关注员工每天在做什么、哪些环节最耗时间，而不是先从某个模型或工具出发设计项目。</p>
+<h4>业务切入</h4>
+<p>从岗位任务与业务流程出发设计方案，而不是从某个模型或工具出发。</p>
 </div>
 <div class="why-card">
 <div class="why-icon">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
 </div>
-<h4>真实材料</h4>
-<p>使用客户真实材料、真实流程和真实任务验证结果，避免系统交付后无法使用。</p>
+<h4>真实验证</h4>
+<p>以客户真实业务数据与流程做验收，交付能日常使用的系统，而不是演示原型。</p>
 </div>
 <div class="why-card">
 <div class="why-icon">
@@ -799,7 +799,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
 </div>
 <h4>全链路承接</h4>
-<p>培训、模型用量、企业 AI 咨询可同步支撑，落地所需的配套能力一步到位。</p>
+<p>培训与企业 AI 咨询可同步支撑，落地所需的配套能力一步到位。</p>
 </div>
 </div>
 </div>
@@ -810,8 +810,8 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">INDUSTRY COVERAGE</div>
-<h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2>
-<p class="sec-desc">信朴科技的 AI 落地实践覆盖新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
+<h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2>
+<p class="sec-desc">AI 落地可服务新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
 </div>
 
 <div class="industry-cloud">
@@ -845,7 +845,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="sec-head">
 <div class="sec-eyebrow">HONORS & ENDORSEMENT</div>
 <h2 class="sec-title">权威认可与<span class="em">资质背书</span></h2>
-<p class="sec-desc">自研软件产品产权自有，按需求交付，长期服务行业客户。</p>
+<p class="sec-desc">自研软件产品产权自有，按需求交付，面向行业客户提供长期交付与维保支持。</p>
 </div>
 
 <div class="honor-list">
@@ -897,7 +897,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <details class="faq-item">
 <summary class="faq-q">Agent 能处理我们的真实业务吗？</summary>
 <div class="faq-a">
-可以。FDE 使用<strong>客户真实材料、真实流程和真实任务</strong>搭建并验证原型，先解决一个完整问题，确认有效后再推广到更多岗位。
+可以。FDE 使用<strong>客户的真实业务数据与流程</strong>搭建并验证原型，先解决一个完整问题，确认有效后再推广到更多岗位。
 </div>
 </details>
 

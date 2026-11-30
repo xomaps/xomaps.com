@@ -271,7 +271,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <!-- ══════════ 服务对象 ══════════ -->
 <section class="audience">
 <div class="wrap">
-<div class="audience-label">已服务覆盖</div>
+<div class="audience-label">可服务行业</div>
 <div class="audience-tags">
 <span>国有企业</span><span>民营集团</span><span>新能源汽车</span><span>智慧出行</span>
 <span>装备制造</span><span>半导体芯片</span><span>邮政物流</span><span>建材家居</span>
@@ -503,7 +503,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="plan-card plan-b">
 <span class="plan-badge">企业级平台 · 快速</span>
 <h4>企业级智能体平台交付</h4>
-<p class="plan-tagline">基于腾讯 WorkBuddy 等企业级智能体平台生态交付，开通即用，复用平台五类生态资产（技能、专家、连接器等）。</p>
+<p class="plan-tagline">基于企业级智能体平台生态交付，开通即用，复用平台生态资产（技能、专家、连接器等）。</p>
 <div class="plan-rows">
 <div class="plan-row"><span class="k">适用场景</span><span class="v">轻量场景快速起步、全员日常使用、按席位扩展</span></div>
 <div class="plan-row"><span class="k">生态复用</span><span class="v">平台生态资产复用，场景搭建周期短</span></div>
@@ -737,8 +737,8 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">INDUSTRY COVERAGE</div>
-<h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2>
-<p class="sec-desc">信朴科技的 Agent 定制与 AI 落地实践覆盖新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
+<h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2>
+<p class="sec-desc">Agent 定制与 AI 落地可服务新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
 </div>
 
 <div class="industry-cloud">
@@ -815,7 +815,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 
 <div class="faq-list">
 <details class="faq-item" open>
-<summary class="faq-q">自研底座和企业级平台（如 WorkBuddy）怎么选？</summary>
+<summary class="faq-q">自研底座和企业级智能体平台怎么选？</summary>
 <div class="faq-a">
 按数据敏感度、部署形态与场景深度选：<strong>数据敏感、私有化、深度定制选自研底座</strong>；全员普及、轻场景、快速起步选企业级智能体平台。两者可组合——平台做普及与轻场景，自研底座承载核心业务，信朴科技的交付方法论在两种底座上一致。
 </div>
