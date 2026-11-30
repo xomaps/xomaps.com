@@ -1,7 +1,7 @@
 ---
-title: "信朴科技 | 自研软件产品与企业 AI 落地服务商"
-description: "广州信朴科技有限公司以自研底座为支撑，自研软件产品产权自有、按需求交付，支持 SaaS 订阅、私有化部署与一站式全包交付（域名、服务器、SSL 证书与域名解析一并配齐），并上架云市场与企业微信应用市场。同时提供企业 AI 落地、Agent 定制与 AI 原生研发服务。"
-keywords: "自研软件,软件授权,私有化部署,SaaS订阅,一站式交付,企业微信应用,云市场,Agent定制,企业AI落地,信朴科技"
+title: "信朴科技 | 自研软件产品 ISV · SaaS 订阅与私有化部署 · 企业 AI 落地"
+description: "广州信朴科技有限公司，软件 ISV：自研软件产品产权自有、按需求交付，支持 SaaS 订阅、私有化部署与一站式全包交付（域名、服务器、SSL 证书与域名解析一并配齐），OpenAPI 与 MCP 开放接入，上架云市场与企业微信应用市场；并依托自研底座提供企业 AI 落地、Agent 定制与 AI 原生研发培训服务。"
+keywords: "软件ISV,自研软件,私有化部署,SaaS订阅,软件授权,OpenAPI,MCP,云市场,企业微信应用,Agent定制,企业AI落地,信朴科技"
 nav: "home"
 date: 2026-11-18
 draft: false
@@ -377,21 +377,21 @@ section{padding:72px 0}
 <div class="hero-slide active">
 <div class="bg"></div>
 <div class="wrap" style="padding-top:140px;">
-<div class="hero-eyebrow"><span class="dot"></span>企业 AI 能力建设与应用落地服务商 · 自研软件产品产权自有</div>
-<h1><span class="line1">让 AI 真正走进</span><span class="line2">企业的业务流程</span></h1>
-<p class="sub">信朴科技以自研软件产品为底座，围绕企业 AI 落地提供咨询、培训、工具模型、Agent 定制与内化建设的一体化支持——学·用·建·管，一站式闭环。</p>
-<div class="hero-chips"><span>自研软件产品产权自有</span><span>SaaS 订阅与私有化部署</span><span>企业微信应用上架</span><span>云市场入驻服务商</span></div>
-<div class="hero-cta"><a href="/contact.html#form" class="btn btn-accent btn-lg">联系信朴科技</a><a href="/services.html" class="btn btn-ghost btn-lg">查看服务</a></div>
+<div class="hero-eyebrow"><span class="dot"></span>软件 ISV · 自研软件产品产权自有 · 按需求交付</div>
+<h1><span class="line1">自研软件产品，</span><span class="line2">SaaS 与私有化双形态交付</span></h1>
+<p class="sub">信朴科技是软件 ISV：自研业务系统在真实业务中每日生产运行，软件产权自有、按需求交付，开放接口与生态接入，域名、服务器、证书与解析一站式配齐。</p>
+<div class="hero-chips"><span>自研软件产品产权自有</span><span>SaaS 订阅与私有化部署</span><span>云市场与企业微信应用上架</span><span>OpenAPI · MCP 开放接入</span></div>
+<div class="hero-cta"><a href="/services.html" class="btn btn-accent btn-lg">查看软件产品</a><a href="/cloud.html" class="btn btn-ghost btn-lg">私有化部署</a></div>
 </div>
 </div>
 <div class="hero-slide">
 <div class="bg"></div>
 <div class="wrap" style="padding-top:140px;">
-<div class="hero-eyebrow"><span class="dot"></span>学 · 用 · 建 · 管 —— 企业 AI 落地闭环方法论</div>
-<h1><span class="line1">不只是培训，</span><span class="line2">更是让人把 AI 用起来</span></h1>
-<p class="sub">从高管认知到员工实操，从 Prompt 工程到 Agent 定制，信朴科技陪企业完成 AI 落地的每一步。</p>
-<div class="hero-chips"><span>企业 AI 培训</span><span>WorkBuddy 推广</span><span>Agent 定制</span><span>场景化落地</span></div>
-<div class="hero-cta"><a href="/ai-training.html" class="btn btn-accent btn-lg">了解培训</a><a href="/ai-landing.html" class="btn btn-ghost btn-lg">落地路径</a></div>
+<div class="hero-eyebrow"><span class="dot"></span>依托自研底座的企业 AI 服务</div>
+<h1><span class="line1">不只是培训，</span><span class="line2">更是让 AI 落进业务流程</span></h1>
+<p class="sub">从场景诊断到 Agent 定制，从 AI 原生研发方法到组织内化，信朴科技以自研系统的真实运行经验，陪企业完成 AI 落地的每一步。</p>
+<div class="hero-chips"><span>AI 落地咨询</span><span>Agent 定制</span><span>AI 原生研发与培训</span><span>FDE 现场共创</span></div>
+<div class="hero-cta"><a href="/ai-landing.html" class="btn btn-accent btn-lg">落地路径</a><a href="/ai-training.html" class="btn btn-ghost btn-lg">AI 研发与培训</a></div>
 </div>
 </div>
 <div class="hero-slide">
@@ -435,21 +435,23 @@ section{padding:72px 0}
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">SERVICE DIRECTIONS</div>
-<h2 class="sec-title">七大服务方向，<span class="em">覆盖 AI 落地全链路</span></h2>
-<p class="sec-desc">企业所处阶段不同，需要的服务也不同。信朴科技的服务可以独立采购，也可以组合为完整的企业 AI 建设项目。</p>
+<h2 class="sec-title">自研产品与 AI 服务，<span class="em">一个供应商配齐</span></h2>
+<p class="sec-desc">企业阶段与目标不同，适合的组合也不同。以下产品与服务可单独采购，也可按实施路径组合为完整项目。</p>
 </div>
 <div class="svc-carousel-wrap">
 <div class="svc-carousel" id="svcCarousel">
 <div class="svc-track" id="svcTrack">
-<div class="svc-card"><a href="/ai-efficiency.html"><div class="svc-num">01</div><div class="svc-thumb"><img src="/assets/img/20260814/ban3.png" alt="AI 提效"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h4>AI 提效</h4><div class="svc-tag">学·用·建·管，一站式闭环</div><ul class="svc-features"><li>企业 AI 培训 + 模型用量 + Agent 定制 + 咨询</li><li>让人会用 AI、让模型用得省</li><li>让场景真落地、让投入沉淀为资产</li></ul><a href="/ai-efficiency.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
 <div class="svc-card">
-<a href="/cloud.html"><div class="svc-num">02</div><div class="svc-thumb"><img src="/assets/img/20260814/ban2.png" alt="私有化部署与托管"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h4>私有化部署与托管</h4><div class="svc-tag">软件产权自有 · 按需求交付</div><ul class="svc-features"><li>私有化环境交付与运维托管</li><li>域名、服务器、证书、解析全包配齐</li><li>SaaS 订阅与私有化双形态可选</li></ul><a href="/cloud.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a>
+<a href="/cloud.html"><div class="svc-num">01</div><div class="svc-thumb"><img src="/assets/img/20260814/ban2.png" alt="私有化部署与托管"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><h4>私有化部署与托管</h4><div class="svc-tag">软件产权自有 · 按需求交付</div><ul class="svc-features"><li>私有化环境交付与运维托管</li><li>域名、服务器、证书、解析全包配齐</li><li>SaaS 订阅与私有化双形态可选</li></ul><a href="/cloud.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a>
 </div>
-<div class="svc-card"><a href="/ai-landing.html"><div class="svc-num">03</div><div class="svc-thumb"><img src="/assets/img/20260814/ban1.png" alt="AI 落地"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h4>AI 落地</h4><div class="svc-tag">从场景到业务，真实落地</div><ul class="svc-features"><li>场景识别与 AI 机会诊断</li><li>工具导入与工作流改造</li><li>FDE 现场共创，真实材料验证</li></ul><a href="/ai-landing.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
-<div class="svc-card"><a href="/ai-training.html"><div class="svc-num">04</div><div class="svc-thumb"><img src="/assets/img/theme/1617443834642507.jpg" alt="AI 转型培训"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h4>AI 转型培训</h4><div class="svc-tag">建立认知 · 普及能力 · 培养骨干</div><ul class="svc-features"><li>线上：WorkBuddy 使用 / Prompt 工程</li><li>线下七大模块：通识 / 思维 / Vibe Coding</li><li>诊断式定制训练营 · 标准课程包</li></ul><a href="/ai-training.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
-<div class="svc-card"><a href="/agent.html"><div class="svc-num">05</div><div class="svc-thumb"><img src="/assets/img/20260814/ban1.png" alt="Agent 定制"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4M8 16h.01M16 16h.01"/></svg></div><h4>Agent 定制</h4><div class="svc-tag">FDE 现场共创 · 五步法落地</div><ul class="svc-features"><li>知识问答 / 客服 / 销售辅助</li><li>运营分析 / 报告 / 流程协同</li><li>场景→知识→原型→试点→交接</li></ul><a href="/agent.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
-<div class="svc-card"><a href="/token-supply.html"><div class="svc-num">06</div><div class="svc-thumb"><img src="/assets/img/20260814/ban3.png" alt="Token 供应"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h4>Token 供应</h4><div class="svc-tag">GPT · Gemini 等主流模型</div><ul class="svc-features"><li>模型用量稳定供给与资源管理</li><li>50 席以上赠 2000 元兑换券</li><li>后续用量约官网 45 折</li></ul><a href="/token-supply.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
-<div class="svc-card"><a href="/workbuddy-training.html"><div class="svc-num">07</div><div class="svc-thumb"><img src="/assets/img/theme/1617443834642507.jpg" alt="WorkBuddy 培训"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div><h4>WorkBuddy 培训</h4><div class="svc-tag">AI 办公助手专项培训</div><ul class="svc-features"><li>WorkBuddy 使用方法与最佳实践</li><li>Prompt 工程与知识库搭建</li><li>50 席起购，面向企业全员推广</li></ul><a href="/workbuddy-training.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
+<div class="svc-card">
+<a href="/licensing.html"><div class="svc-num">02</div><div class="svc-thumb"><img src="/assets/img/theme/1617443834642507.jpg" alt="软件授权与订阅"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div><h4>软件授权与订阅</h4><div class="svc-tag">按规模计价 · 版本持续升级</div><ul class="svc-features"><li>SaaS 按年订阅，私有化一次授权加年度维保</li><li>按席位、点位规模与启用模块组合计价</li><li>报价透明，实施与维保内容单列</li></ul><a href="/licensing.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a>
+</div>
+<div class="svc-card"><a href="/token-supply.html"><div class="svc-num">03</div><div class="svc-thumb"><img src="/assets/img/20260814/ban3.png" alt="开放接口与生态接入"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h4>开放接口与生态接入</h4><div class="svc-tag">OpenAPI · MCP · 云市场</div><ul class="svc-features"><li>标准 OpenAPI 与 MCP 协议接入</li><li>对接财务、OA、ERP 与自建中台</li><li>云市场与企业微信应用市场上架</li></ul><a href="/token-supply.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
+<div class="svc-card"><a href="/ai-efficiency.html"><div class="svc-num">04</div><div class="svc-thumb"><img src="/assets/img/20260814/ban3.png" alt="AI 提效"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h4>AI 提效</h4><div class="svc-tag">自研系统进入日常流程</div><ul class="svc-features"><li>业务流程线上化：资源、订单、派单、报告</li><li>AI 助理进入销售与运营日常</li><li>让工具落在真实工作流，而不是演示里</li></ul><a href="/ai-efficiency.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
+<div class="svc-card"><a href="/ai-landing.html"><div class="svc-num">05</div><div class="svc-thumb"><img src="/assets/img/20260814/ban1.png" alt="AI 落地"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h4>AI 落地</h4><div class="svc-tag">从场景到业务，真实落地</div><ul class="svc-features"><li>场景识别与 AI 机会诊断</li><li>工具导入与工作流改造</li><li>FDE 现场共创，真实材料验证</li></ul><a href="/ai-landing.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
+<div class="svc-card"><a href="/agent.html"><div class="svc-num">06</div><div class="svc-thumb"><img src="/assets/img/20260814/ban1.png" alt="Agent 定制"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4M8 16h.01M16 16h.01"/></svg></div><h4>Agent 定制</h4><div class="svc-tag">FDE 现场共创 · 五步法落地</div><ul class="svc-features"><li>知识问答 / 客服 / 销售辅助</li><li>运营分析 / 报告 / 流程协同</li><li>先试点后推广 · 真实业务验证</li></ul><a href="/agent.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
+<div class="svc-card"><a href="/ai-training.html"><div class="svc-num">07</div><div class="svc-thumb"><img src="/assets/img/theme/1617443834642507.jpg" alt="AI 原生研发与培训"></div><div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h4>AI 原生研发与培训</h4><div class="svc-tag">产物链 · 门禁 · 度量</div><ul class="svc-features"><li>工程化方法让 AI 产出可复现、可验收</li><li>从高管认知到骨干实操分层培训</li><li>定制训练营与标准课程两种交付</li></ul><a href="/ai-training.html" class="svc-link">了解详情<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div></a></div>
 </div>
 </div>
 </div>
@@ -465,7 +467,7 @@ section{padding:72px 0}
 <div class="wrap">
 <div class="sec-head" style="margin-bottom:48px">
 <div class="sec-eyebrow"><span class="dot"></span>ABOUT XOMAPS<sup></sup> · 关于信朴科技</div>
-<h2 class="sec-title">让 AI 真正走进<span class="em">企业的业务流程</span></h2>
+<h2 class="sec-title">软件 ISV，<span class="em">也是 AI 落地亲历者</span></h2>
 <p class="sec-desc">企业 AI 能力建设与应用落地服务商 · 自研软件产品产权自有</p>
 </div>
 <div class="about-layout">
@@ -485,21 +487,21 @@ section{padding:72px 0}
 -->
 </div>
 <div class="about-content">
-<p class="about-intro">广州信朴科技有限公司，<strong>企业 AI 能力建设与应用落地服务商</strong>。自研底座与企业级智能体平台双轨交付，围绕企业 AI 落地提供咨询、培训、工具模型、Agent 定制与内化建设的一体化支持——<strong>学 · 用 · 建 · 管</strong>，一站式闭环。软件产品产权自有，支持 SaaS 订阅与私有化部署，并可上架云市场与企业微信应用市场交付。</p>
+<p class="about-intro">广州信朴科技有限公司，<strong>软件 ISV</strong>。自研软件产品产权自有，业务系统每天在真实业务中生产运行；支持 SaaS 订阅与私有化部署双形态交付，OpenAPI 与 MCP 开放接入，并可上架云市场与企业微信应用市场。<strong>以自研底座为根基</strong>，信朴科技把跑通自己业务的软件与 AI 经验，延伸为企业 AI 落地、Agent 定制与 AI 原生研发培训服务。</p>
 <div class="about-highlights">
 <div class="ah-item"><div class="ah-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><div class="ah-title">底座双轨</div><div class="ah-desc">自研底座与企业级智能体平台，按需选型</div></div>
 <div class="ah-item"><div class="ah-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><div class="ah-title">双形态交付</div><div class="ah-desc">SaaS 订阅与私有化部署</div></div>
 <div class="ah-item"><div class="ah-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><div class="ah-title">开放生态</div><div class="ah-desc">云市场与企业微信应用上架</div></div>
 </div>
 <div class="about-quote">
-<p>让企业里的每一个人，都能把 AI 真正用起来。AI 的价值不在演示，而在业务闭环——信朴科技的使命是帮助企业完成从认知、工具到组织能力的内化。</p>
+<p>软件要天天有人用才有价值，AI 也一样。信朴科技先在自己的业务里把系统与 AI 用起来，再把跑通的经验带给客户——落地不是演示，是日常。</p>
 <div class="aq-author">— 信朴科技 · 企业理念</div>
 </div>
 </div>
 </div>
 <div class="about-services-row">
-<a href="/workbuddy-training.html" class="as-card"><div class="as-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="as-title">企业 AI 培训</div></a>
-<a href="/token-supply.html" class="as-card"><div class="as-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="as-title">模型 Token 供应</div></a>
+<a href="/licensing.html" class="as-card"><div class="as-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div class="as-title">软件授权与订阅</div></a>
+<a href="/token-supply.html" class="as-card"><div class="as-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="as-title">开放接口与生态接入</div></a>
 <a href="/agent.html" class="as-card"><div class="as-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/></svg></div><div class="as-title">Agent 定制与 FDE</div></a>
 <a href="/cloud.html" class="as-card"><div class="as-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div><div class="as-title">私有化部署与咨询</div></a>
 </div>
@@ -508,12 +510,12 @@ section{padding:72px 0}
 
 <section class="bg-gradient">
 <div class="wrap">
-<div class="sec-head"><div class="sec-eyebrow">WHY XOMAPS<sup></sup></div><h2 class="sec-title">既是落地服务商，<span class="em">也是 AI 落地亲历者</span></h2><p class="sec-desc">信朴科技不止于做演示——从咨询到应用的一体化能力，让 AI 真正落进业务流程。</p></div>
+<div class="sec-head"><div class="sec-eyebrow">WHY XOMAPS<sup></sup></div><h2 class="sec-title">做自研产品，<span class="em">也做自己产品的第一用户</span></h2><p class="sec-desc">信朴科技不止于做演示——自研产品在真实业务中每日运行，从软件交付到 AI 应用的一体化能力，让方案真正落进业务流程。</p></div>
 <div class="why-grid">
-<div class="why-card"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h4>一体化能力</h4><p>同时具备咨询、培训、工具、模型、知识库和 Agent 服务能力，减少多个供应商之间的沟通与割裂。</p></div>
-<div class="why-card"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h4>业务起点</h4><p>更关注员工每天在做什么、哪些环节最耗时间，而不是先从某个模型或工具出发设计项目。</p></div>
-<div class="why-card"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h4>实操共建</h4><p>无论培训还是定制项目，都使用客户真实材料、真实流程和真实任务验证结果，避免交付后无法使用。</p></div>
-<div class="why-card" ><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div><h4>短期与长期兼顾</h4><p>先用培训和试点获得可见成果，再逐步建设知识库、Agent 与内部人才体系，控制投入节奏和实施风险。</p></div>
+<div class="why-card"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><h4>一体化能力</h4><p>同时具备自研产品、私有化交付、开放接口与 AI 服务能力，减少多个供应商之间的沟通与割裂。</p></div>
+<div class="why-card"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h4>业务切入</h4><p>从岗位任务与业务流程出发设计方案，而不是从某个模型或工具出发。</p></div>
+<div class="why-card"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><h4>真实验证</h4><p>每个项目都用客户自己的业务数据与真实流程做验收，交付能日常使用的系统，而不是演示原型。</p></div>
+<div class="why-card" ><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div><h4>节奏可控</h4><p>先以试点换取可见效果，再分阶段建设知识库与组织机制，投入节奏始终可控。</p></div>
 </div>
 </div>
 </section>
@@ -521,12 +523,12 @@ section{padding:72px 0}
 <section>
 <div class="wrap">
 <div class="method-wrap">
-<div class="method-head"><div class="sec-eyebrow">METHODOLOGY</div><h2 class="sec-title">学·用·建·管，<span class="em">让 AI 真正闭环</span></h2><p class="sec-desc">信朴科技的四个坚持，不是口号，而是企业 AI 落地中真正遵循的工作方式——从方向到人，从工具到价值。</p></div>
+<div class="method-head"><div class="sec-eyebrow">METHODOLOGY</div><h2 class="sec-title">方向、人、工具、价值，<span class="em">四步闭环</span></h2><p class="sec-desc">这不是口号，而是信朴科技在软件交付与 AI 落地中遵循的工作方式——从方向到人，从工具到价值。</p></div>
 <div class="method-grid">
-<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="ms-label">STEP 01 · 学</div><h4>以咨询定方向</h4><p>先识别 AI 机会、梳理场景、设计路径，让企业在投入之前看清方向，避免盲目采购和零散试用。</p></div>
-<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7h7v7M21 7l-9 9-3-3-5 5"/></svg></div><div class="ms-label">STEP 02 · 用</div><h4>以实操培育人</h4><p>通过真实任务训练，让员工不仅「听懂 AI」，更能在岗位中用起来，把方法变成可复用的能力。</p></div>
-<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><div class="ms-label">STEP 03 · 建</div><h4>以工具承载场景</h4><p>为员工提供稳定、统一、便于推广的 AI 使用入口——让工具进入真实工作流，而不是停留在演示里。</p></div>
-<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div class="ms-label">STEP 04 · 管</div><h4>以应用实现价值</h4><p>把验证有效的做法固化为知识库、流程、Agent 与组织机制——让 AI 变成可持续的业务能力。</p></div>
+<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="ms-label">STEP 01 · 方向</div><h4>先诊断再投入</h4><p>梳理业务流程与提效机会，确定优先级和实施路径，让每一笔投入有明确目标。</p></div>
+<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7h7v7M21 7l-9 9-3-3-5 5"/></svg></div><div class="ms-label">STEP 02 · 人</div><h4>培训贴岗位</h4><p>用真实任务做训练，让方法长在具体岗位上，而不是停留在课堂里。</p></div>
+<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div><div class="ms-label">STEP 03 · 工具</div><h4>系统承场景</h4><p>以自研产品承载业务流程，让能力沉淀在系统里，不随人员流动而流失。</p></div>
+<div class="method-step"><div class="ms-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div class="ms-label">STEP 04 · 价值</div><h4>成果成资产</h4><p>把验证有效的做法固化进流程、知识库与组织机制，形成可复用的业务资产。</p></div>
 </div>
 </div>
 </div>
@@ -534,7 +536,7 @@ section{padding:72px 0}
 
 <section class="bg-soft">
 <div class="wrap">
-<div class="sec-head"><div class="sec-eyebrow">CAPABILITIES</div><h2 class="sec-title">自研底座支撑，<span class="em">按需求交付</span></h2><p class="sec-desc">从产品形态到交付方式，每一项能力都围绕企业 AI 真实落地构建。</p></div>
+<div class="sec-head"><div class="sec-eyebrow">CAPABILITIES</div><h2 class="sec-title">自研底座支撑，<span class="em">按需求交付</span></h2><p class="sec-desc">从产品形态到交付方式，每一项能力都围绕企业真实业务构建。</p></div>
 <div class="stats-grid">
 <div class="stat-card"><div class="stat-num"><span class="accent">自研</span></div><div class="stat-label">软件产品产权自有</div></div>
 <div class="stat-card"><div class="stat-num"><span class="accent">双形态</span></div><div class="stat-label">SaaS 订阅与私有化部署</div></div>
@@ -542,7 +544,7 @@ section{padding:72px 0}
 <div class="stat-card"><div class="stat-num"><span class="accent">企微</span></div><div class="stat-label">企业微信应用上架</div></div>
 <div class="stat-card"><div class="stat-num"><span class="accent">云市场</span></div><div class="stat-label">云市场服务商入驻</div></div>
 <div class="stat-card"><div class="stat-num"><span class="accent">开放</span></div><div class="stat-label">开放接口与生态接入</div></div>
-<div class="stat-card"><div class="stat-num"><span class="accent">闭环</span></div><div class="stat-label">学 · 用 · 建 · 管方法论</div></div>
+<div class="stat-card"><div class="stat-num"><span class="accent">闭环</span></div><div class="stat-label">方向·人·工具·价值 四步闭环</div></div>
 <div class="stat-card"><div class="stat-num"><span class="accent">长期</span></div><div class="stat-label">版本持续迭代与本地支持</div></div>
 </div>
 </div>
@@ -551,44 +553,44 @@ section{padding:72px 0}
 <section class="clients-section">
 <div class="wrap">
 <div class="clients-head sec-head">
-<div class="sec-eyebrow"><span class="dot"></span>TRUSTED BY · 合作客户</div>
-<h2 class="sec-title">多行业企业的<span class="em">共同选择</span></h2>
-<p class="sec-sub">从新能源汽车到金融科技，信朴科技的合作实践覆盖制造、服务与科技专业服务行业。</p>
+<div class="sec-eyebrow"><span class="dot"></span>INDUSTRY COVERAGE · 可服务行业</div>
+<h2 class="sec-title">可服务的<span class="em">行业方向</span></h2>
+<p class="sec-sub">从新能源汽车到金融科技，以下为信朴科技可服务的行业方向，具体方案按客户业务场景定制。</p>
 </div>
 </div>
 <div class="clients-marquee-wrap">
 <div class="clients-marquee">
 <div class="marquee-track">
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">车</span></div><div class="name">某新能源汽车企业</div><div class="industry">新能源汽车</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">行</span></div><div class="name">某智慧出行平台</div><div class="industry">智慧出行</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">装</span></div><div class="name">某装备制造企业</div><div class="industry">装备制造</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">芯</span></div><div class="name">某半导体企业</div><div class="industry">半导体</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">邮</span></div><div class="name">某邮政物流企业</div><div class="industry">邮政物流</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">游</span></div><div class="name">某游戏研发企业</div><div class="industry">游戏文娱</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">教</span></div><div class="name">某教育科技企业</div><div class="industry">教育科技</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">电</span></div><div class="name">某工业电子企业</div><div class="industry">工业电子</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">岩</span></div><div class="name">某运动连锁品牌</div><div class="industry">运动休闲</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">服</span></div><div class="name">某企业服务平台</div><div class="industry">企业服务 SaaS</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">人</span></div><div class="name">某人力资源机构</div><div class="industry">人力资源</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">建</span></div><div class="name">某建材陶瓷企业</div><div class="industry">建材陶瓷</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">产</span></div><div class="name">某知识产权机构</div><div class="industry">知识产权</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">金</span></div><div class="name">某金融科技企业</div><div class="industry">金融科技</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">车</span></div><div class="name">新能源汽车</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">行</span></div><div class="name">智慧出行</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">装</span></div><div class="name">装备制造</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">芯</span></div><div class="name">半导体</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">邮</span></div><div class="name">邮政物流</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">游</span></div><div class="name">游戏文娱</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">教</span></div><div class="name">教育科技</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">电</span></div><div class="name">工业电子</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">岩</span></div><div class="name">运动休闲</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">服</span></div><div class="name">企业服务 SaaS</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">人</span></div><div class="name">人力资源</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">建</span></div><div class="name">建材陶瓷</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">产</span></div><div class="name">知识产权</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">金</span></div><div class="name">金融科技</div></div>
 </div>
 <div class="marquee-track">
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">车</span></div><div class="name">某新能源汽车企业</div><div class="industry">新能源汽车</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">行</span></div><div class="name">某智慧出行平台</div><div class="industry">智慧出行</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">装</span></div><div class="name">某装备制造企业</div><div class="industry">装备制造</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">芯</span></div><div class="name">某半导体企业</div><div class="industry">半导体</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">邮</span></div><div class="name">某邮政物流企业</div><div class="industry">邮政物流</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">游</span></div><div class="name">某游戏研发企业</div><div class="industry">游戏文娱</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">教</span></div><div class="name">某教育科技企业</div><div class="industry">教育科技</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">电</span></div><div class="name">某工业电子企业</div><div class="industry">工业电子</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">岩</span></div><div class="name">某运动连锁品牌</div><div class="industry">运动休闲</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">服</span></div><div class="name">某企业服务平台</div><div class="industry">企业服务 SaaS</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">人</span></div><div class="name">某人力资源机构</div><div class="industry">人力资源</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">建</span></div><div class="name">某建材陶瓷企业</div><div class="industry">建材陶瓷</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">产</span></div><div class="name">某知识产权机构</div><div class="industry">知识产权</div></div>
-<div class="client-chip"><div class="logo-img"><span class="logo-mono">金</span></div><div class="name">某金融科技企业</div><div class="industry">金融科技</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">车</span></div><div class="name">新能源汽车</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">行</span></div><div class="name">智慧出行</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">装</span></div><div class="name">装备制造</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">芯</span></div><div class="name">半导体</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">邮</span></div><div class="name">邮政物流</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">游</span></div><div class="name">游戏文娱</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">教</span></div><div class="name">教育科技</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">电</span></div><div class="name">工业电子</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">岩</span></div><div class="name">运动休闲</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">服</span></div><div class="name">企业服务 SaaS</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">人</span></div><div class="name">人力资源</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">建</span></div><div class="name">建材陶瓷</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">产</span></div><div class="name">知识产权</div></div>
+<div class="client-chip"><div class="logo-img"><span class="logo-mono">金</span></div><div class="name">金融科技</div></div>
 </div>
 </div>
 </div>
@@ -597,7 +599,7 @@ section{padding:72px 0}
 
 <section class="bg-soft">
 <div class="wrap">
-<div class="sec-head"><div class="sec-eyebrow">INDUSTRY COVERAGE</div><h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2><p class="sec-desc">信朴科技的合作实践覆盖企业 AI 咨询、能力培养、工具导入和业务场景应用建设，客户来自制造业、服务业与科技专业服务三大板块。</p></div>
+<div class="sec-head"><div class="sec-eyebrow">INDUSTRY COVERAGE</div><h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2><p class="sec-desc">信朴科技可覆盖企业 AI 咨询、能力培养、工具导入和业务场景应用建设，行业方向覆盖制造业、服务业与科技专业服务三大板块。</p></div>
 <div class="industry-cloud">
 <span class="hot">新能源汽车</span><span class="hot">智慧出行</span><span class="hot">装备制造</span><span class="hot">半导体芯片</span>
 <span>邮政物流</span><span>建材陶瓷</span><span>知识产权</span><span>金融科技</span>

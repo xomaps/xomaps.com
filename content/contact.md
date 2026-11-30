@@ -342,7 +342,7 @@ section,.contact-card,.dir-card,.promise-card,.faq,.step,.addr-card,.map-card{op
 <span class="line1">开启您的</span>
 <span class="line2">企业 AI 建设之旅</span>
 </h1>
-<p class="sub">无论是一次培训、一个 Agent 试点，还是完整的企业 AI 建设规划，信朴科技都可以为您提供合适的起点。培训、WorkBuddy、模型用量、FDE、Agent 和咨询服务均可独立开展，也可组合交付。</p>
+<p class="sub">无论是一次培训、一个 Agent 试点，还是一套自研软件产品的授权与订阅，信朴科技都可以为您提供合适的起点。咨询、培训、Agent 定制、软件授权与私有化部署均可独立开展，也可组合交付。</p>
 <div class="hero-cta">
 <a href="tel:18926108189" class="hero-phone">
 <span class="ph-ico">
@@ -504,11 +504,12 @@ section,.contact-card,.dir-card,.promise-card,.faq,.step,.addr-card,.map-card{op
 <label>咨询方向 <span class="req">*</span></label>
 <select name="direction" required>
 <option value="">请选择您感兴趣的服务方向</option>
+<option value="软件授权">软件授权与订阅</option>
+<option value="私有化部署">私有化部署与托管</option>
+<option value="开放接入">开放接口与生态接入</option>
 <option value="培训">企业 AI 培训</option>
-<option value="模型用量">模型用量与 Token 成本服务</option>
 <option value="Agent定制">Agent 定制与 FDE 现场协助</option>
 <option value="咨询">企业 AI 咨询</option>
-<option value="WorkBuddy">WorkBuddy 工具与席位</option>
 <option value="云计算">云计算服务</option>
 <option value="综合">综合方案 / 暂未确定</option>
 </select>
@@ -544,22 +545,22 @@ section,.contact-card,.dir-card,.promise-card,.faq,.step,.addr-card,.map-card{op
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
 </div>
 <h4>企业 AI 培训</h4>
-<div class="dir-scene">建立认知 · 普及能力 · 培养骨干</div>
-<p>线上培训、线下七大模块课程、诊断式定制训练营与课后陪跑，让员工真正能用 AI 解决问题。</p>
+<div class="dir-scene">认知普及 · 岗位实操 · 骨干培养</div>
+<p>线上课程、线下分模块实训、企业定制训练营与课后陪跑，让员工真正能用 AI 解决问题。</p>
 <a href="#form" class="dir-link">咨询培训
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
 </a>
 </div>
 
-<div class="dir-card" onclick="selectDir('模型用量')">
+<div class="dir-card" onclick="selectDir('软件授权')">
 <div class="dir-stage">DIRECTION 02</div>
 <div class="dir-ico">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
 </div>
-<h4>模型用量与成本</h4>
-<div class="dir-scene">GPT · Gemini 等主流模型</div>
-<p>模型用量稳定供给、Token 成本规划与使用优化，50 席以上赠 2000 元兑换券，后续约官网 45 折。</p>
-<a href="#form" class="dir-link">咨询用量
+<h4>软件授权与订阅</h4>
+<div class="dir-scene">SaaS 订阅 · 私有化授权 · 持续升级</div>
+<p>SaaS 按年订阅，私有化为一次授权加年度维保；按席位、业务规模与启用模块组合计价，报价透明。</p>
+<a href="#form" class="dir-link">咨询授权
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
 </a>
 </div>
@@ -668,7 +669,7 @@ section,.contact-card,.dir-card,.promise-card,.faq,.step,.addr-card,.map-card{op
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
 </div>
 <h4>灵活组合</h4>
-<p>培训、WorkBuddy、模型用量、FDE、Agent、咨询均可独立开展，也可以按路径组合交付，控制投入节奏。</p>
+<p>咨询、培训、Agent 定制、软件授权、私有化部署均可独立开展，也可以按路径组合交付，控制投入节奏。</p>
 <div class="promise-num">独立 · 组合皆可</div>
 </div>
 </div>
@@ -688,7 +689,7 @@ section,.contact-card,.dir-card,.promise-card,.faq,.step,.addr-card,.map-card{op
 <details class="faq" open>
 <summary>第一次联系，需要准备什么信息？</summary>
 <div class="faq-a">
-不需要特别准备。您只需说明<strong>企业名称、联系人、大致的团队规模</strong>，以及希望解决的方向（比如想做培训、想试 Agent、想了解模型用量），信朴科技商务会引导您进入后续沟通。越具体的需求描述，越有助于我们快速匹配方案。
+不需要特别准备。您只需说明<strong>企业名称、联系人、大致的团队规模</strong>，以及希望解决的方向（比如想做培训、想试 Agent、想了解软件授权与订阅），信朴科技商务会引导您进入后续沟通。越具体的需求描述，越有助于我们快速匹配方案。
 </div>
 </details>
 
@@ -700,16 +701,16 @@ section,.contact-card,.dir-card,.promise-card,.faq,.step,.addr-card,.map-card{op
 </details>
 
 <details class="faq">
-<summary>WorkBuddy 多少席位起购？有什么权益？</summary>
+<summary>软件授权与订阅怎么计价？</summary>
 <div class="faq-a">
-WorkBuddy <strong>50 个席位起购</strong>。采购 50 席及以上，赠送 2,000 元模型兑换券；后续模型用量可按模型官网公开价格的约 <strong>45 折</strong>提供服务。实际适用模型、计费口径与服务周期以双方商务确认为准。
+自研软件产品按<strong>席位规模、业务规模与启用模块</strong>三个维度组合计价：SaaS 按年订阅，私有化为一次授权加年度维保。报价单逐项列明实施、培训与维保内容，具体价格与优惠以双方商务确认为准。
 </div>
 </details>
 
 <details class="faq">
 <summary>服务地区有限制吗？外地企业可以合作吗？</summary>
 <div class="faq-a">
-信朴科技总部在广州，服务覆盖全国。<strong>线上培训与远程协作不受地域限制</strong>；广东地区客户满足采购条件后可根据排期提供线下支持，外地客户的现场 FDE 服务可另行沟通安排。
+信朴科技总部在广州，可服务全国。<strong>线上培训与远程协作不受地域限制</strong>；广东地区客户满足采购条件后可根据排期提供线下支持，外地客户的现场 FDE 服务可另行沟通安排。
 </div>
 </details>
 
@@ -1577,3 +1578,32 @@ pointer-events:none;animation:sidePulse 2.2s ease-out infinite;
 .side-tool .tip{display:none}
 }
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "信朴科技是什么类型的公司？",
+      "acceptedAnswer": {"@type": "Answer", "text": "广州信朴科技有限公司是软件 ISV：自研软件产品产权自有、按需求交付，支持 SaaS 订阅、私有化部署、云市场与企业微信应用上架，OpenAPI 与 MCP 开放接入；并依托自研底座提供企业 AI 落地、Agent 定制与 AI 原生研发培训服务。"}
+    },
+    {
+      "@type": "Question",
+      "name": "软件授权与订阅怎么计价？",
+      "acceptedAnswer": {"@type": "Answer", "text": "按席位规模、业务规模与启用模块三个维度组合计价：SaaS 按年订阅，私有化为一次授权加年度维保。报价单逐项列明实施、培训与维保内容，不做隐形收费。"}
+    },
+    {
+      "@type": "Question",
+      "name": "私有化部署包含服务器和证书吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以全包。信朴科技提供域名、服务器、SSL 证书与域名解析一站式配齐的私有化交付，也可使用企业自有环境部署，两种方式均含部署实施与运维托管选项。"}
+    },
+    {
+      "@type": "Question",
+      "name": "定制一个 Agent 需要多久？",
+      "acceptedAnswer": {"@type": "Answer", "text": "按场景复杂度而定，通常数周内完成原型与试点；复杂场景可分期建设，先从高价值场景切入，先以试点场景小步快跑，见效后再扩大范围。"}
+    }
+  ]
+}
+</script>

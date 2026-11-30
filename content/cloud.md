@@ -269,7 +269,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <!-- ══════════ 服务对象 ══════════ -->
 <section class="audience">
 <div class="wrap">
-<div class="audience-label">服务已覆盖</div>
+<div class="audience-label">可服务行业</div>
 <div class="audience-tags">
 <span>国有企业</span><span>民营集团</span><span>新能源汽车</span><span>智慧出行</span>
 <span>装备制造</span><span>半导体芯片</span><span>邮政物流</span><span>建材家居</span>
@@ -682,7 +682,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="why-card">
 <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg></div>
 <h4>部署 + AI 一站式</h4>
-<p>部署之外同步提供 AI 培训、模型用量与 Agent 定制，落地与智能化一步到位。</p>
+<p>部署之外同步提供 AI 培训与 Agent 定制，落地与智能化一步到位。</p>
 </div>
 </div>
 </div>
@@ -693,8 +693,8 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">INDUSTRY COVERAGE</div>
-<h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2>
-<p class="sec-desc">信朴科技的部署实践覆盖新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
+<h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2>
+<p class="sec-desc">私有化部署可服务新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
 </div>
 
 <div class="industry-cloud">
@@ -728,7 +728,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="sec-head">
 <div class="sec-eyebrow">HONORS & ENDORSEMENT</div>
 <h2 class="sec-title">我们的能力与<span class="em">交付承诺</span></h2>
-<p class="sec-desc">自研软件产品产权自有，按需求交付，长期服务行业客户。</p>
+<p class="sec-desc">自研软件产品产权自有，按需求交付，面向行业客户提供长期交付与维保支持。</p>
 </div>
 
 <div class="honor-list">
@@ -801,7 +801,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <details class="faq-item">
 <summary class="faq-q">服务范围覆盖哪些地区？</summary>
 <div class="faq-a">
-公司位于<strong>广州</strong>，服务覆盖华南及全国客户；大型项目可安排现场支持，日常通过远程协作与工单体系保障，响应及时。
+公司位于<strong>广州</strong>，可服务华南及全国客户；大型项目可安排现场支持，日常通过远程协作与工单体系保障，响应及时。
 </div>
 </details>
 </div>

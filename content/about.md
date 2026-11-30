@@ -271,12 +271,12 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <!-- ══════════ Hero ══════════ -->
 <header class="hero">
 <div class="wrap">
-<div class="hero-eyebrow">企业 AI 能力建设与应用落地服务商 · 自研软件产品产权自有</div>
+<div class="hero-eyebrow">软件 ISV · 自研软件产品产权自有 · 按需求交付</div>
 <h1>
 <span class="line1">认识信朴科技</span>
-<span class="line2">让 AI 真正走进企业业务流程</span>
+<span class="line2">从软件产品到落地服务</span>
 </h1>
-<p class="sub">以自研软件产品为底座，围绕企业 AI 落地提供咨询、培训、工具模型、Agent 定制与内化建设的一体化支持。</p>
+<p class="sub">自研软件产品产权自有、按需求交付；并依托自研底座，提供企业 AI 落地咨询与培训、Agent 定制与组织内化建设的一体化支持。</p>
 <div class="hero-chips">
 <span>自研软件产品产权自有</span>
 <span>SaaS 订阅与私有化部署</span>
@@ -293,7 +293,7 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <!-- ══════════ 服务对象 ══════════ -->
 <section class="audience">
 <div class="wrap">
-<div class="audience-label">已服务覆盖</div>
+<div class="audience-label">可服务行业</div>
 <div class="audience-tags">
 <span>国有企业</span><span>民营集团</span><span>新能源汽车</span><span>智慧出行</span>
 <span>装备制造</span><span>半导体芯片</span><span>邮政物流</span><span>建材家居</span>
@@ -314,8 +314,8 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="intro">
 <div class="intro-text">
 <p class="lead">广州信朴科技有限公司以自研软件产品为底座，是企业 AI 能力建设与应用落地服务商。</p>
-<p>围绕企业 AI 落地，信朴科技提供从前期<strong>咨询、能力培训、工具与模型服务</strong>，到<strong>知识库、Agent 定制和组织内化建设</strong>的一体化支持。我们相信，真正有效的 AI 建设，需要让员工不仅「听懂 AI」，更能在岗位中用起来，并把有效做法沉淀为企业长期能力。</p>
-<p>信朴科技支持从一个课程、一个部门或一个 Agent 开始，也可以协助企业规划从能力普及到应用落地的完整建设项目——以咨询定方向，以实操培育人，以工具承载场景，以应用实现价值。</p>
+<p>依托自研软件产品，信朴科技提供从前期<strong>咨询、能力培训</strong>，到<strong>系统落地、知识库、Agent 定制和组织内化建设</strong>的一体化支持。我们相信，真正有效的 AI 建设，需要让员工不仅「听懂 AI」，更能在岗位中用起来，并把有效做法沉淀为企业长期能力。</p>
+<p>信朴科技支持从一个课程、一个部门或一个 Agent 开始，也可以协助企业规划从能力普及到应用落地的完整建设项目——先诊断再投入，培训贴岗位，系统承场景，成果沉淀为资产。</p>
 </div>
 <div class="intro-card">
 <h4>公司概况</h4>
@@ -366,7 +366,7 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 </div>
 <div class="stat-card">
 <div class="stat-num"><span class="accent">闭环</span></div>
-<div class="stat-label">学 · 用 · 建 · 管方法论</div>
+<div class="stat-label">方向·人·工具·价值 闭环方法论</div>
 </div>
 <div class="stat-card">
 <div class="stat-num"><span class="accent">长期</span></div>
@@ -399,17 +399,17 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="tl-item">
 <div class="tl-stage">PHASE 03 · 服务延伸</div>
 <h4>从云服务走向企业 AI 建设</h4>
-<p>随着大模型与企业 AI 需求兴起，把云服务积累的行业理解与交付能力，延伸到企业 AI 培训、工具导入、模型用量与场景落地。</p>
+<p>随着大模型与企业 AI 需求兴起，把自研产品积累的行业理解与交付能力，延伸到企业 AI 培训、工具导入与场景落地。</p>
 </div>
 <div class="tl-item">
 <div class="tl-stage">PHASE 04 · 能力闭环</div>
 <h4>咨询 + 培训 + 工具 + 定制一体化</h4>
-<p>形成「企业 AI 培训、模型用量与 Token 成本服务、Agent 定制与 FDE 现场协助、企业 AI 咨询」四大服务方向，构建从诊断到内化的完整落地闭环。</p>
+<p>形成「业务提效、企业 AI 培训、Agent 定制与 FDE 现场协助、企业 AI 咨询」四大服务方向，构建从诊断到内化的完整落地闭环。</p>
 </div>
 <div class="tl-item">
 <div class="tl-stage">PHASE 05 · 行业验证</div>
 <h4>跨行业验证，落地进真实业务</h4>
-<p>合作实践覆盖制造、出行、装备、半导体、金融科技等行业，把 AI 真正落进企业的真实业务流程。</p>
+<p>可服务制造、出行、装备、半导体、金融科技等行业，把 AI 真正落进企业的真实业务流程。</p>
 </div>
 </div>
 </div>
@@ -421,7 +421,7 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="sec-head">
 <div class="sec-eyebrow">SERVICE DIRECTIONS</div>
 <h2 class="sec-title">四大服务方向，<span class="em">可独立采购，也可组合</span></h2>
-<p class="sec-desc">企业所处阶段不同，需要的服务也不同。信朴科技的服务可以独立采购，也可以组合为完整的企业 AI 建设项目。</p>
+<p class="sec-desc">企业阶段与目标不同，适合的组合也不同。以下服务可单独采购，也可按实施路径组合为完整项目。</p>
 </div>
 
 <div class="prod-grid">
@@ -431,10 +431,10 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
 </div>
 <h4>企业 AI 培训</h4>
-<div class="prod-scene">建立认知 · 普及能力 · 培养骨干</div>
+<div class="prod-scene">认知普及 · 岗位实操 · 骨干培养</div>
 <ul class="prod-features">
-<li>线上培训：WorkBuddy 使用 / Prompt 工程</li>
-<li>线下七大模块：通识 / 思维 / Cost Opt</li>
+<li>实操培训：AI 工具使用 / Prompt 工程</li>
+<li>线下分模块实训：通识 / 提效 / 场景实操</li>
 <li>Vibe Coding / 场景训练营 / 知识库</li>
 <li>方案 A 诊断定制 · 方案 B 标准课程包</li>
 </ul>
@@ -445,13 +445,13 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="prod-icon">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg>
 </div>
-<h4>模型用量与成本服务</h4>
-<div class="prod-scene">GPT · Gemini 等主流模型</div>
+<h4>业务提效</h4>
+<div class="prod-scene">自研系统进入日常流程</div>
 <ul class="prod-features">
-<li>模型用量稳定供给与资源管理</li>
-<li>Token 成本规划与使用优化</li>
-<li>50 席以上赠 2000 元兑换券</li>
-<li>后续用量约官网 45 折</li>
+<li>业务流程线上化：资源、订单、派单、报告</li>
+<li>AI 助理进入销售与运营日常</li>
+<li>自研产品承载场景 · 按需求交付</li>
+<li>版本持续迭代与本地支持</li>
 </ul>
 </div>
 
@@ -464,7 +464,7 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="prod-scene">现场共创 · 真实材料验证</div>
 <ul class="prod-features">
 <li>FDE 现场解决方案工程共创</li>
-<li>五步法：场景→知识→原型→试点→交接</li>
+<li>五步推进：需求定义 → 知识准备 → 原型验证 → 试点运行 → 推广交接</li>
 <li>知识 / 客服 / 销售 / 运营 / 报告</li>
 <li>流程协同 / 研发辅助七大类型</li>
 </ul>
@@ -531,7 +531,7 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">OUR VALUES</div>
-<h2 class="sec-title">信朴科技的四个坚持，<span class="em">也是落地的方法</span></h2>
+<h2 class="sec-title">四条工作原则，<span class="em">也是落地的方法</span></h2>
 <p class="sec-desc">这四句话不是口号，而是信朴科技在企业 AI 落地中真正遵循的工作方式——从方向到人，从工具到价值。</p>
 </div>
 
@@ -539,29 +539,29 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="value-card">
 <div class="value-num">01</div>
 <div class="value-body">
-<h4>以咨询定方向</h4>
-<p>让企业在投入之前看清方向——先识别 AI 机会、梳理场景、设计路径，避免盲目采购和零散试用。</p>
+<h4>先诊断再投入</h4>
+<p>投入之前先看清方向：梳理业务场景、排列优先级、设计实施路径。</p>
 </div>
 </div>
 <div class="value-card">
 <div class="value-num">02</div>
 <div class="value-body">
-<h4>以实操培育人</h4>
-<p>让员工不仅「听懂 AI」，更能在岗位中用起来——通过真实任务训练，把方法变成可复用的能力。</p>
+<h4>培训贴岗位</h4>
+<p>用真实任务做训练，让方法长在具体岗位上，而不是停留在课堂里。</p>
 </div>
 </div>
 <div class="value-card">
 <div class="value-num">03</div>
 <div class="value-body">
-<h4>以工具承载场景</h4>
-<p>为员工提供稳定、统一、便于推广的 AI 使用入口——让工具进入真实工作流，而不是停留在演示里。</p>
+<h4>系统承场景</h4>
+<p>以自研产品承载流程与场景，能力沉淀在系统里，不随人员流动而流失。</p>
 </div>
 </div>
 <div class="value-card">
 <div class="value-num">04</div>
 <div class="value-body">
-<h4>以应用实现价值</h4>
-<p>把验证有效的做法固化为知识库、流程、Agent 与组织机制——让 AI 变成可持续的业务能力。</p>
+<h4>成果成资产</h4>
+<p>把验证有效的做法固化进流程与知识库，变成企业自己的业务资产。</p>
 </div>
 </div>
 </div>
@@ -573,8 +573,8 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">WHY XOMAPS<sup></sup></div>
-<h2 class="sec-title">既是落地服务商，<span class="em">也是 AI 落地亲历者</span></h2>
-<p class="sec-desc">信朴科技不止于做演示——从咨询到应用的一体化能力，让 AI 真正落进业务流程。</p>
+<h2 class="sec-title">自研系统的日常运营者，<span class="em">客户落地的同行者</span></h2>
+<p class="sec-desc">自研产品每天在自己业务里真实运行，信朴科技把跑通的经验与能力带给客户。</p>
 </div>
 
 <div class="why-grid">
@@ -590,21 +590,21 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
 </div>
 <h4>业务起点</h4>
-<p>更关注员工每天在做什么、哪些环节最耗时间，而不是先从某个模型或工具出发设计项目。</p>
+<p>从岗位任务与业务流程出发设计方案，而不是从某个模型或工具出发。</p>
 </div>
 <div class="why-card">
 <div class="why-icon">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
 </div>
 <h4>实操共建</h4>
-<p>无论培训还是定制项目，都使用客户真实材料、真实流程和真实任务验证结果，避免交付后无法使用。</p>
+<p>项目以客户真实业务数据与流程做验收，交付能日常使用的系统，而不是演示原型。</p>
 </div>
 <div class="why-card">
 <div class="why-icon">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
 </div>
 <h4>短期与长期兼顾</h4>
-<p>先用培训和试点获得可见成果，再逐步建设知识库、Agent 与内部人才体系，控制投入节奏和实施风险。</p>
+<p>先以试点换取可见效果，再分阶段建设知识库与组织机制，投入节奏始终可控。</p>
 </div>
 </div>
 </div>
@@ -615,8 +615,8 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">INDUSTRY COVERAGE</div>
-<h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2>
-<p class="sec-desc">信朴科技的合作实践覆盖企业 AI 咨询、能力培养、工具导入和业务场景应用建设，客户来自制造业、服务业与科技专业服务三大板块。</p>
+<h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2>
+<p class="sec-desc">信朴科技可覆盖企业 AI 咨询、能力培养、工具导入和业务场景应用建设，行业方向覆盖制造业、服务业与科技专业服务三大板块。</p>
 </div>
 
 <div class="industry-cloud">
@@ -643,27 +643,27 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <section>
 <div class="wrap">
 <div class="sec-head">
-<div class="sec-eyebrow">CLIENTS</div>
-<h2 class="sec-title">多行业企业的，<span class="em">共同选择</span></h2>
-<p class="sec-desc">这些客户在 AI 咨询、能力培养、工具导入和业务场景应用建设中选择了信朴科技。</p>
+<div class="sec-eyebrow">INDUSTRY COVERAGE</div>
+<h2 class="sec-title">可服务的<span class="em">行业方向</span></h2>
+<p class="sec-desc">以下为信朴科技可服务的行业方向，具体方案按客户业务场景定制。</p>
 </div>
 
 <div class="client-grid">
-<div class="client-card"><div class="client-name">某新能源汽车企业</div><div class="client-ind">新能源汽车</div></div>
-<div class="client-card"><div class="client-name">某智慧出行平台</div><div class="client-ind">出行平台</div></div>
-<div class="client-card"><div class="client-name">某装备制造企业</div><div class="client-ind">装备制造</div></div>
-<div class="client-card"><div class="client-name">某半导体企业</div><div class="client-ind">半导体</div></div>
-<div class="client-card"><div class="client-name">某邮政物流企业</div><div class="client-ind">邮政服务</div></div>
-<div class="client-card"><div class="client-name">某科技服务机构</div><div class="client-ind">科技服务</div></div>
-<div class="client-card"><div class="client-name">某游戏研发企业</div><div class="client-ind">游戏</div></div>
-<div class="client-card"><div class="client-name">某教育科技企业</div><div class="client-ind">教育科技</div></div>
-<div class="client-card"><div class="client-name">某工业电子企业</div><div class="client-ind">工业电子</div></div>
-<div class="client-card"><div class="client-name">某运动连锁品牌</div><div class="client-ind">运动休闲</div></div>
-<div class="client-card"><div class="client-name">某企业服务平台</div><div class="client-ind">企业服务 SaaS</div></div>
-<div class="client-card"><div class="client-name">某人力资源机构</div><div class="client-ind">人力资源</div></div>
-<div class="client-card"><div class="client-name">某建材陶瓷企业</div><div class="client-ind">建材陶瓷</div></div>
-<div class="client-card"><div class="client-name">某知识产权机构</div><div class="client-ind">知识产权</div></div>
-<div class="client-card"><div class="client-name">某金融科技企业</div><div class="client-ind">金融科技</div></div>
+<div class="client-card"><div class="client-name">新能源汽车</div></div>
+<div class="client-card"><div class="client-name">出行平台</div></div>
+<div class="client-card"><div class="client-name">装备制造</div></div>
+<div class="client-card"><div class="client-name">半导体</div></div>
+<div class="client-card"><div class="client-name">邮政服务</div></div>
+<div class="client-card"><div class="client-name">科技服务</div></div>
+<div class="client-card"><div class="client-name">游戏</div></div>
+<div class="client-card"><div class="client-name">教育科技</div></div>
+<div class="client-card"><div class="client-name">工业电子</div></div>
+<div class="client-card"><div class="client-name">运动休闲</div></div>
+<div class="client-card"><div class="client-name">企业服务 SaaS</div></div>
+<div class="client-card"><div class="client-name">人力资源</div></div>
+<div class="client-card"><div class="client-name">建材陶瓷</div></div>
+<div class="client-card"><div class="client-name">知识产权</div></div>
+<div class="client-card"><div class="client-name">金融科技</div></div>
 </div>
 </div>
 </section>
@@ -674,7 +674,7 @@ section,.prod-card,.why-card,.team-card,.value-card,.honor-item,.stat-card,.clie
 <div class="sec-head">
 <div class="sec-eyebrow">HONORS & ENDORSEMENT</div>
 <h2 class="sec-title">我们的能力与<span class="em">交付承诺</span></h2>
-<p class="sec-desc">自研软件产品产权自有，按需求交付，长期服务行业客户。</p>
+<p class="sec-desc">自研软件产品产权自有，按需求交付，面向行业客户提供长期交付与维保支持。</p>
 </div>
 
 <div class="honor-list">

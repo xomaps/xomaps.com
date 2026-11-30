@@ -249,9 +249,9 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <span class="line1">AI 转型培训</span>
 <span class="line2">让团队从知道 AI 到会用 AI</span>
 </h1>
-<p class="sub">以「线上培训 + 线下七大模块 + 定制训练营 + 课后陪跑」，让员工不仅听懂 AI，更能在岗位中使用 AI 解决问题。</p>
+<p class="sub">以「线上课程 + 线下分模块实训 + 定制训练营 + 课后陪跑」，让员工不仅听懂 AI，更能在岗位中使用 AI 解决问题。</p>
 <div class="hero-chips">
-<span>线上培训</span><span>线下七大模块</span><span>定制训练营</span><span>课后陪跑</span>
+<span>线上课程</span><span>线下分模块实训</span><span>定制训练营</span><span>课后陪跑</span>
 </div>
 <div class="hero-cta">
 <a href="/contact.html#form" class="btn btn-accent btn-lg">预约培训咨询</a>
@@ -263,7 +263,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <!-- ══════════ 服务对象 ══════════ -->
 <section class="audience">
 <div class="wrap">
-<div class="audience-label">服务已覆盖</div>
+<div class="audience-label">可服务行业</div>
 <div class="audience-tags">
 <span>国有企业</span><span>民营集团</span><span>新能源汽车</span><span>智慧出行</span>
 <span>装备制造</span><span>半导体芯片</span><span>邮政物流</span><span>建材家居</span>
@@ -317,7 +317,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="pain-body">
 <h4>工具买了 · 没人会用</h4>
 <p>AI 工具买了，岗位面对真实任务依然无从下手。</p>
-<span class="pain-solve">✓ WorkBuddy 实操 + Prompt 工程</span>
+<span class="pain-solve">✓ 真实任务实操 + Prompt 工程</span>
 </div>
 </div>
 <div class="pain-card">
@@ -372,12 +372,12 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="flow-num">线上</div>
 <div class="flow-tag">线上打基础</div>
 <h4>线上培训</h4>
-<p>WorkBuddy 实操 + Prompt 工程，50 席起购</p>
+<p>真实任务实操 + Prompt 工程，按企业规模开课</p>
 </div>
 <div class="flow-step">
 <div class="flow-num">线下</div>
 <div class="flow-tag">线下出深度</div>
-<h4>线下七大模块</h4>
+<h4>线下分模块实训</h4>
 <p>通识 · 思维 · 成本 · Vibe Coding · 场景训练营</p>
 </div>
 <div class="flow-step">
@@ -416,9 +416,9 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <h4>线上培训</h4>
 <div class="prod-scene">场景：快速上手全员普及</div>
 <ul class="prod-features">
-<li>WorkBuddy 使用与场景培训</li>
+<li>AI 工具使用与场景实操</li>
 <li>Prompt 工程与高质量对话方法</li>
-<li>50 席起购 · 资料处理与内容生成</li>
+<li>面向全员 · 资料处理与内容生成</li>
 <li>岗位提示词模板沉淀</li>
 </ul>
 <a href="/contact.html#form" class="prod-link">立即咨询 →</a>
@@ -427,7 +427,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="prod-card">
 <div class="prod-stage">STAGE 02 · 线下</div>
 <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
-<h4>线下七大模块</h4>
+<h4>线下分模块实训</h4>
 <div class="prod-scene">场景：体系化能力提升</div>
 <ul class="prod-features">
 <li>AI 通识 · AI 思维</li>
@@ -441,7 +441,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="prod-card">
 <div class="prod-stage">STAGE 03 · 定制</div>
 <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
-<h4>诊断式定制训练营</h4>
+<h4>企业定制训练营</h4>
 <div class="prod-scene">场景：先诊断后定制</div>
 <ul class="prod-features">
 <li>围绕真实业务设计课程</li>
@@ -475,13 +475,13 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="sec-head">
 <div class="sec-eyebrow">DELIVERY PLAN</div>
 <h2 class="sec-title">两种交付方案，<span class="em">按 AI 成熟度选择</span></h2>
-<p class="sec-desc">方案 A 诊断式定制训练营适合有明确业务场景、希望课程贴合自身的企业；方案 B 标准化课程包适合需要快速全员普及的企业。两种方式可独立采购，也可组合使用。</p>
+<p class="sec-desc">方案 A 企业定制训练营适合有明确业务场景、希望课程贴合自身的企业；方案 B 标准化课程包适合需要快速全员普及的企业。两种方式可独立采购，也可组合使用。</p>
 </div>
 
 <div class="plan-grid">
 <div class="plan-card plan-a">
 <span class="plan-badge">方案 A · 推荐</span>
-<h4>诊断式定制训练营</h4>
+<h4>企业定制训练营</h4>
 <p class="plan-tagline">先诊断后定制，围绕企业真实业务设计课程与场景实操。</p>
 <div class="plan-rows">
 <div class="plan-row"><span class="k">适用企业</span><span class="v">有明确业务场景，希望课程贴合自身业务</span></div>
@@ -629,7 +629,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="case-metrics">
 <div class="case-metric">
 <div class="v">线上打基础</div>
-<div class="l">WorkBuddy + Prompt 工程</div>
+<div class="l">实操训练 + Prompt 工程</div>
 </div>
 <div class="case-metric">
 <div class="v">课后陪跑</div>
@@ -681,8 +681,8 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">INDUSTRY COVERAGE</div>
-<h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2>
-<p class="sec-desc">信朴科技的 AI 培训实践覆盖新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
+<h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2>
+<p class="sec-desc">AI 培训可服务新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
 </div>
 
 <div class="industry-cloud">
@@ -716,7 +716,7 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <div class="sec-head">
 <div class="sec-eyebrow">HONORS & ENDORSEMENT</div>
 <h2 class="sec-title">权威认可与<span class="em">资质背书</span></h2>
-<p class="sec-desc">自研软件产品产权自有，按需求交付，长期服务行业客户。</p>
+<p class="sec-desc">自研软件产品产权自有，按需求交付，面向行业客户提供长期交付与维保支持。</p>
 </div>
 
 <div class="honor-list">
@@ -768,14 +768,14 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 <details class="faq-item">
 <summary class="faq-q">多少人可以开课？</summary>
 <div class="faq-a">
-线上培训（WorkBuddy 等）<strong>50 席起购</strong>；线下训练营按企业实际规模定制，可与商务团队沟通具体安排。
+线下训练营按企业实际规模定制；线上课程可覆盖全员普及，具体开课规模与安排可与商务团队沟通确认。
 </div>
 </details>
 
 <details class="faq-item">
 <summary class="faq-q">课程会结合我们自身业务吗？</summary>
 <div class="faq-a">
-可以。方案 A 诊断式定制训练营会<strong>先诊断、后定制</strong>，围绕真实业务设计课程与练习任务；也可结合客户材料沉淀岗位提示词模板。
+可以。方案 A 企业定制训练营会<strong>先诊断、后定制</strong>，围绕真实业务设计课程与练习任务；也可结合客户材料沉淀岗位提示词模板。
 </div>
 </details>
 

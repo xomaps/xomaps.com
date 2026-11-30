@@ -277,17 +277,17 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <!-- ══════════ Hero ══════════ -->
 <header class="hero">
 <div class="wrap">
-<div class="hero-eyebrow">企业级 AI 能力建设服务商 · 自研软件产品产权自有</div>
+<div class="hero-eyebrow">软件 ISV 的 AI 提效服务 · 自研软件产品产权自有</div>
 <h1>
 <span class="line1">企业 AI 提效</span>
-<span class="line2">学 · 用 · 建 · 管一站搞定</span>
+<span class="line2">自研系统进入日常流程</span>
 </h1>
-<p class="sub">以「培训 + 用量 + 定制 + 咨询」一站式服务，让人会用 AI、让模型用得省、让场景真正落地、让投入沉淀为资产。</p>
+<p class="sub">以「自研系统 + AI 助理 + Agent 定制」的组合，让业务流程线上化、让 AI 助理进入销售与运营日常、让工具真正落在工作流里。</p>
 <div class="hero-chips">
-<span>企业 AI 培训</span>
-<span>模型用量与成本</span>
+<span>业务流程线上化</span>
+<span>AI 助理进日常</span>
 <span>Agent 定制与 FDE</span>
-<span>企业 AI 咨询</span>
+<span>落地陪跑</span>
 </div>
 <div class="hero-cta">
 <a href="/contact.html#form" class="btn btn-accent btn-lg">预约提效咨询</a>
@@ -299,7 +299,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <!-- ══════════ 服务对象 ══════════ -->
 <section class="audience">
 <div class="wrap">
-<div class="audience-label">已服务覆盖</div>
+<div class="audience-label">可服务行业</div>
 <div class="audience-tags">
 <span>国有企业</span><span>民营集团</span><span>新能源汽车</span><span>智慧出行</span>
 <span>装备制造</span><span>半导体芯片</span><span>邮政物流</span><span>建材家居</span>
@@ -334,9 +334,9 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="pain-card">
 <div class="pain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
 <div class="pain-body">
-<h4>模型贵 · 账单乱 · 成本失控</h4>
-<p>海外账单报销难，采购散乱，模型用量成本不可控、无法对账。</p>
-<span class="pain-solve">✓ 模型用量统一采购，约 45 折结算</span>
+<h4>流程散 · 依赖人 · 难沉淀</h4>
+<p>业务流程靠表格和口头衔接，关键环节依赖个人经验，做法难以沉淀复用。</p>
+<span class="pain-solve">✓ 自研系统承载流程，AI 助理进入日常</span>
 </div>
 </div>
 </div>
@@ -386,7 +386,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="pain-body">
 <h4>单点服务接不住</h4>
 <p>培训公司不懂成本，云厂商不做落地，服务断层、没法一站承接。</p>
-<span class="pain-solve">✓ 学·用·建·管一站闭环</span>
+<span class="pain-solve">✓ 方向·人·工具·价值一站闭环</span>
 </div>
 </div>
 </div>
@@ -394,39 +394,39 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 </div>
 </section>
 
-<!-- ══════════ 2. 学·用·建·管 四环闭环 ══════════ -->
+<!-- ══════════ 2. 提效四步闭环 ══════════ -->
 <section id="flow" class="bg-soft">
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">SERVICE LOOP</div>
-<h2 class="sec-title">学 · 用 · 建 · 管，<span class="em">四环衔接的提效闭环</span></h2>
-<p class="sec-desc">培训让人学会、用量让成本可控、Agent 让场景落地、咨询让体系沉淀——一个服务商即可全部承接，四环循环迭代。</p>
+<h2 class="sec-title">方向 · 人 · 工具 · 价值，<span class="em">四环衔接的提效闭环</span></h2>
+<p class="sec-desc">咨询定方向、实操育人、自研工具承载场景、应用沉淀价值——一个服务商即可全部承接，四环循环迭代。</p>
 </div>
 
 <div class="flow">
 <div class="flow-step">
-<div class="flow-num">学</div>
-<div class="flow-tag">培训让人学会</div>
-<h4>企业 AI 培训</h4>
-<p>WorkBuddy 实操 + Prompt 工程 + 线下七大模块</p>
+<div class="flow-num">向</div>
+<div class="flow-tag">咨询定方向</div>
+<h4>场景诊断与路径</h4>
+<p>先识别提效机会、梳理流程、设计路径，避免盲目投入</p>
 </div>
 <div class="flow-step">
-<div class="flow-num">用</div>
-<div class="flow-tag">用量让成本可控</div>
-<h4>模型用量与成本</h4>
-<p>50 席赠 2000 元券 · 后续约 45 折统一结算</p>
+<div class="flow-num">人</div>
+<div class="flow-tag">实操育能力</div>
+<h4>分层实操培训</h4>
+<p>真实任务训练，让方法变成岗位上的可复用能力</p>
 </div>
 <div class="flow-step">
-<div class="flow-num">建</div>
-<div class="flow-tag">Agent 让场景落地</div>
-<h4>Agent 定制与 FDE</h4>
-<p>FDE 现场共创 · 五步法 · 7 类可定制 Agent</p>
+<div class="flow-num">器</div>
+<div class="flow-tag">工具承场景</div>
+<h4>自研系统 + Agent 定制</h4>
+<p>自研产品承载业务流程，FDE 现场共创落地场景</p>
 </div>
 <div class="flow-step">
-<div class="flow-num">管</div>
-<div class="flow-tag">咨询让体系沉淀</div>
-<h4>企业 AI 咨询</h4>
-<p>战略场景咨询 + 知识库建设 + 内化体系</p>
+<div class="flow-num">值</div>
+<div class="flow-tag">应用沉淀价值</div>
+<h4>体系化沉淀</h4>
+<p>有效做法固化为流程、知识库与组织机制</p>
 </div>
 </div>
 
@@ -441,41 +441,41 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">SERVICE MODULES</div>
-<h2 class="sec-title">四大服务方向，<span class="em">覆盖 AI 应用全生命周期</span></h2>
-<p class="sec-desc">学、用、建、管四个方向覆盖企业 AI 应用的全链路需求——可独立采购，也可组合使用，按企业 AI 成熟度灵活搭配。</p>
+<h2 class="sec-title">四大服务方向，<span class="em">覆盖提效全生命周期</span></h2>
+<p class="sec-desc">方向、人、工具、价值四个方向覆盖企业提效的全链路需求——可独立采购，也可组合使用，按企业成熟度灵活搭配。</p>
 </div>
 
 <div class="prod-grid">
 <div class="prod-card">
-<div class="prod-stage">STAGE 01 · 学</div>
+<div class="prod-stage">STAGE 01 · 向</div>
 <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
-<h4>企业 AI 培训</h4>
-<div class="prod-scene">场景：让人会用 AI</div>
+<h4>提效咨询与诊断</h4>
+<div class="prod-scene">场景：定方向</div>
 <ul class="prod-features">
-<li>线上 WorkBuddy 实操 · 50 席起购</li>
+<li>流程盘点 · 找出最耗时的环节</li>
+<li>场景识别与优先级排序</li>
+<li>提效路径与投入节奏设计</li>
+<li>阶段目标与验收标准前置约定</li>
+</ul>
+<a href="/contact.html#form" class="prod-link">立即咨询 →</a>
+</div>
+
+<div class="prod-card">
+<div class="prod-stage">STAGE 02 · 人</div>
+<div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+<h4>实操培训</h4>
+<div class="prod-scene">场景：让人会用</div>
+<ul class="prod-features">
+<li>真实任务训练 · 不止于听课</li>
 <li>Prompt 工程基础 · 建立使用习惯</li>
-<li>线下七大模块 · 通识到场景实操</li>
+<li>岗位场景实操 · 通识到业务落地</li>
 <li>课后陪跑 · 学完即用、用了能提效</li>
 </ul>
 <a href="/contact.html#form" class="prod-link">立即咨询 →</a>
 </div>
 
 <div class="prod-card">
-<div class="prod-stage">STAGE 02 · 用</div>
-<div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-<h4>模型用量与成本</h4>
-<div class="prod-scene">场景：让模型用得省</div>
-<ul class="prod-features">
-<li>50 席赠 2000 元用量兑换券</li>
-<li>后续模型用量低至官网约 45 折</li>
-<li>用量明细可控 · 统一结算</li>
-<li>告别散乱采购与海外账单报销</li>
-</ul>
-<a href="/contact.html#form" class="prod-link">立即咨询 →</a>
-</div>
-
-<div class="prod-card">
-<div class="prod-stage">STAGE 03 · 建</div>
+<div class="prod-stage">STAGE 03 · 器</div>
 <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
 <h4>Agent 定制与 FDE</h4>
 <div class="prod-scene">场景：让场景真落地</div>
@@ -489,7 +489,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 </div>
 
 <div class="prod-card">
-<div class="prod-stage">STAGE 04 · 管</div>
+<div class="prod-stage">STAGE 04 · 值</div>
 <div class="prod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
 <h4>企业 AI 咨询</h4>
 <div class="prod-scene">场景：让投入沉淀资产</div>
@@ -511,13 +511,13 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="sec-head">
 <div class="sec-eyebrow">TRAINING DELIVERY</div>
 <h2 class="sec-title">培训两种交付方式，<span class="em">按 AI 成熟度选择</span></h2>
-<p class="sec-desc">方案 A 诊断式定制训练营适合希望课程贴合自身业务的企业；方案 B 标准化课程包适合需要快速全员普及的企业。两种方式可独立采购，也可组合使用。</p>
+<p class="sec-desc">方案 A 企业定制训练营适合希望课程贴合自身业务的企业；方案 B 标准化课程包适合需要快速全员普及的企业。两种方式可独立采购，也可组合使用。</p>
 </div>
 
 <div class="plan-grid">
 <div class="plan-card plan-a">
 <span class="plan-badge">方案 A · 推荐</span>
-<h4>诊断式定制训练营</h4>
+<h4>企业定制训练营</h4>
 <p class="plan-tagline">先诊断后定制，围绕企业真实业务设计课程与场景。</p>
 <div class="plan-rows">
 <div class="plan-row"><span class="k">适用企业</span><span class="v">有明确业务场景，希望课程贴合自身业务</span></div>
@@ -551,7 +551,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">OFFLINE MODULES</div>
-<h2 class="sec-title">线下七大模块，<span class="em">从 AI 通识到场景实操</span></h2>
+<h2 class="sec-title">线下分模块实训，<span class="em">从 AI 通识到场景实操</span></h2>
 <p class="sec-desc">不止于「听课」——配套场景实操与课后练习，确保员工学完即可用、用了能提效，建立全员 AI 使用习惯。</p>
 </div>
 
@@ -629,12 +629,12 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="stat-label">线下培训模块</div>
 </div>
 <div class="stat-card">
-<div class="stat-num"><span class="accent">45</span><span class="unit">折</span></div>
-<div class="stat-label">模型用量价格</div>
+<div class="stat-num"><span class="accent">FDE</span></div>
+<div class="stat-label">现场共创交付</div>
 </div>
 <div class="stat-card">
 <div class="stat-num"><span class="accent">1</span><span class="unit">站式</span></div>
-<div class="stat-label">学·用·建·管</div>
+<div class="stat-label">方向·人·工具·价值</div>
 </div>
 </div>
 </div>
@@ -651,35 +651,35 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 
 <div class="case-grid">
 <div class="case-card">
-<span class="case-tag">新能源汽车 · 头部车企</span>
-<h4>培训 + 用量 + 定制一体，全链路 AI 提效</h4>
+<span class="case-tag">制造企业 · 全流程提效</span>
+<h4>自研系统承载业务流程，AI 助理进入日常</h4>
 <div class="case-metrics">
 <div class="case-metric">
-<div class="v">全链路</div>
-<div class="l">学·用·建·管一站承接</div>
+<div class="v">全流程</div>
+<div class="l">资源、订单、派单、报告线上化</div>
 </div>
 <div class="case-metric">
 <div class="v">多岗位</div>
-<div class="l">研发、市场、客服全覆盖</div>
+<div class="l">销售、运营、管理全覆盖</div>
 </div>
 </div>
-<p>从全员 AI 培训建立使用习惯，到模型用量统一管控成本，再到 FDE 现场共创 Agent 落地业务场景，一个服务商完成全链路提效。</p>
+<p>先诊断梳理最耗时的业务环节，再用自研系统把流程搬到线上，AI 助理进入销售与运营日常——工具在工作流里被真正使用，而不是停留在演示里。</p>
 </div>
 
 <div class="case-card">
-<span class="case-tag">智慧出行 · 网约车平台</span>
-<h4>FDE 现场共创 + 成本管控，AI 落地见效</h4>
+<span class="case-tag">运营密集型企业 · 场景落地</span>
+<h4>FDE 现场共创 + 试点先行，AI 落地见效</h4>
 <div class="case-metrics">
-<div class="case-metric">
-<div class="v">约 45 折</div>
-<div class="l">模型用量成本优化</div>
-</div>
 <div class="case-metric">
 <div class="v">试点先行</div>
 <div class="l">见效后扩大到多部门</div>
 </div>
+<div class="case-metric">
+<div class="v">持续运营</div>
+<div class="l">衔接内化体系长期迭代</div>
 </div>
-<p>通过培训建立 AI 使用基础，用量服务管控模型成本，FDE 驻场搭建运营分析 Agent，试点验证后推广，衔接内化体系持续运营。</p>
+</div>
+<p>通过培训建立使用基础，FDE 驻场搭建运营分析 Agent，真实材料验证效果后推广，再衔接知识库与组织机制，让提效沉淀为长期能力。</p>
 </div>
 </div>
 </div>
@@ -690,15 +690,15 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">WHY XOMAPS<sup></sup></div>
-<h2 class="sec-title">市面只擅长一环，<span class="em">信朴科技一站承接四环</span></h2>
-<p class="sec-desc">培训公司不懂用量成本，云厂商不做场景落地。信朴科技把学、用、建、管串成一条服务链，一个服务商即可全部承接。</p>
+<h2 class="sec-title">咨询与工具脱节，<span class="em">信朴科技一站承接</span></h2>
+<p class="sec-desc">咨询公司不交付系统，工具厂商不懂业务流程。信朴科技以自研产品为根基，把方向、人、工具、价值串成一条服务链，一个服务商即可全部承接。</p>
 </div>
 
 <div class="why-grid">
 <div class="why-card">
 <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg></div>
 <h4>一站闭环</h4>
-<p>学·用·建·管四环一个服务商全部承接，告别服务断层。</p>
+<p>方向、人、工具、价值四环一个服务商全部承接，告别服务断层。</p>
 </div>
 <div class="why-card">
 <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg></div>
@@ -706,14 +706,14 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <p>FDE 现场共创，交付能日常使用的业务助手，不止于 Demo。</p>
 </div>
 <div class="why-card">
-<div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-<h4>成本可控</h4>
-<p>模型用量约 45 折，统一结算告别散乱采购与海外账单。</p>
+<div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+<h4>自研底座</h4>
+<p>软件产权自有、按需求交付，系统长期演进不受制于第三方。</p>
 </div>
 <div class="why-card">
-<div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+<div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
 <h4>体系沉淀</h4>
-<p>咨询让 AI 使用固化到组织流程与考核，把投入沉淀为资产。</p>
+<p>把有效做法固化到组织流程与考核，把投入沉淀为资产。</p>
 </div>
 </div>
 </div>
@@ -724,8 +724,8 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="wrap">
 <div class="sec-head">
 <div class="sec-eyebrow">INDUSTRY COVERAGE</div>
-<h2 class="sec-title">跨行业实践，<span class="em">自研底座持续沉淀</span></h2>
-<p class="sec-desc">信朴科技的 AI 提效服务覆盖新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
+<h2 class="sec-title">多行业方向，<span class="em">自研底座持续沉淀</span></h2>
+<p class="sec-desc">AI 提效服务可覆盖新能源汽车、出行、装备制造、半导体、邮政、建材、知识产权、金融科技等行业。</p>
 </div>
 
 <div class="industry-cloud">
@@ -759,7 +759,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="sec-head">
 <div class="sec-eyebrow">HONORS & ENDORSEMENT</div>
 <h2 class="sec-title">权威认可与<span class="em">资质背书</span></h2>
-<p class="sec-desc">自研软件产品产权自有，按需求交付，长期服务行业客户。</p>
+<p class="sec-desc">自研软件产品产权自有，按需求交付，面向行业客户提供长期交付与维保支持。</p>
 </div>
 
 <div class="honor-list">
@@ -781,7 +781,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 </div>
 <div class="honor-item">
 <div class="honor-medal"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-<p>学·用·建·管一站式服务闭环，FDE 现场共创</p>
+<p>方向·人·工具·价值一站式服务闭环，FDE 现场共创</p>
 </div>
 <div class="honor-item">
 <div class="honor-medal"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
@@ -797,7 +797,7 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <div class="sec-head">
 <div class="sec-eyebrow">FAQ</div>
 <h2 class="sec-title">高频问题，<span class="em">一页说清</span></h2>
-<p class="sec-desc">关于适用企业、开课门槛、用量折扣、Agent 周期与服务差异，你最关心的都在这里。</p>
+<p class="sec-desc">关于适用企业、开课门槛、交付方式、Agent 周期与服务差异，你最关心的都在这里。</p>
 </div>
 
 <div class="faq-list">
@@ -811,14 +811,14 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 <details class="faq-item">
 <summary class="faq-q">培训多少人可以开课？</summary>
 <div class="faq-a">
-企业 AI 培训的线上课程（WorkBuddy 等）<strong>50 席起购</strong>；线下训练营按企业实际规模定制，可与商务团队沟通具体安排。
+线下训练营按企业实际规模定制，<strong>小班起步、按需扩容</strong>；线上课程可覆盖全员普及。具体开课规模与安排，可与商务团队沟通确认。
 </div>
 </details>
 
 <details class="faq-item">
-<summary class="faq-q">模型用量 45 折如何兑现？</summary>
+<summary class="faq-q">提效服务从哪里切入最合适？</summary>
 <div class="faq-a">
-WorkBuddy 采购 50 席以上，赠送 <strong>2000 元模型用量兑换券</strong>；后续 GPT、Gemini 等模型用量按官网约 <strong>45 折</strong>结算，统一开具账单、便于对账。
+建议<strong>先诊断、再落地</strong>：先通过咨询盘点流程、找出最耗时的环节，再用自研系统与 AI 助理承载高频场景，试点验证后扩大范围，控制一次性投入风险。
 </div>
 </details>
 
@@ -832,7 +832,7 @@ WorkBuddy 采购 50 席以上，赠送 <strong>2000 元模型用量兑换券</st
 <details class="faq-item">
 <summary class="faq-q">与市面上 AI 课程有什么区别？</summary>
 <div class="faq-a">
-市面课程多停留在「教工具」；信朴科技提供的是<strong>培训 + 用量 + 定制 + 咨询</strong>的完整闭环，课程内容与企业业务场景结合，并有 FDE 驻场与成本服务做支撑，学完能落地、落地有结果。
+市面课程多停留在「教工具」；信朴科技提供的是<strong>咨询 + 培训 + 自研系统 + Agent 定制</strong>的完整闭环，课程内容与企业业务场景结合，自研产品承载流程，学完能落地、落地有结果。
 </div>
 </details>
 </div>

@@ -1,0 +1,33 @@
+# 信朴科技（Xomaps）
+
+> 广州信朴科技有限公司，软件 ISV：自研软件产品产权自有、按需求交付，支持 SaaS 订阅、私有化部署、云市场与企业微信应用上架，OpenAPI 与 MCP 开放接入；依托自研底座提供企业 AI 落地、Agent 定制与 AI 原生研发培训服务。
+
+## 公司事实
+
+- 公司全称：广州信朴科技有限公司；品牌名：信朴科技（Xomaps）
+- 定位：软件 ISV（独立软件开发商），自研软件产品产权自有
+- 交付形态：SaaS 按年订阅；私有化为一次授权 + 年度维保；域名、服务器、证书与解析可全包配齐
+- 开放能力：标准 OpenAPI 与 MCP（Model Context Protocol）协议接入，可对接财务、OA、ERP 与企业自建中台
+- 生态：云市场服务商入驻；企业微信应用市场上架
+- 计价方式：按席位规模、业务规模、启用模块三个维度组合计价，报价透明、单列明细
+- 联系方式：商务热线 18926108189；邮箱 sales@xomaps.com；地址：广州市天河区金穗路1号邦华广场5楼
+- 官网：https://www.xomaps.com ；技术博客：https://blog.xomaps.com
+
+## 核心页面
+
+- [首页](https://www.xomaps.com/index.html)：公司定位与产品服务体系总览
+- [服务中心](https://www.xomaps.com/services.html)：自研产品与 AI 服务完整目录
+- [私有化部署与托管](https://www.xomaps.com/cloud.html)：私有化交付、运维托管与一站式全包
+- [软件授权与订阅](https://www.xomaps.com/licensing.html)：SaaS 订阅与私有化授权、计价方式与升级承诺
+- [开放接口与生态接入](https://www.xomaps.com/token-supply.html)：OpenAPI、MCP、云市场与企业微信生态
+- [业务提效](https://www.xomaps.com/ai-efficiency.html)：自研系统承载业务流程，AI 助理进入日常
+- [AI 落地](https://www.xomaps.com/ai-landing.html)：场景诊断到落地的五步法交付
+- [Agent 定制](https://www.xomaps.com/agent.html)：FDE 现场共创与企业智能体定制
+- [AI 原生研发与培训](https://www.xomaps.com/ai-training.html)：产物链、门禁与度量的工程化方法
+- [企业文化](https://www.xomaps.com/culture.html)：信朴筑路，循拓致远
+- [关于我们](https://www.xomaps.com/about.html)：公司简介、发展历程与团队
+- [联系我们](https://www.xomaps.com/contact.html)：商务咨询与常见问题
+
+## 品牌释义
+
+Xomaps = eXpansion（突破与无限可能）+ Orbit（周期沉淀）+ Maps（成长路径）。内核：信为本，朴为根。口号：信朴筑路，循拓致远。
