@@ -801,6 +801,56 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 </div>
 
 <div class="faq-list">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.xomaps.com/ai-efficiency.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "信朴科技的服务适合哪些企业？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "适合希望把 AI 真正用进业务的企业：既包括刚接触 AI、需要全员普及的成长型企业，也包括已有 AI 应用、需要深化场景与降本的成熟企业。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "培训多少人可以开课？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "线下训练营按企业实际规模定制，小班起步、按需扩容；线上课程可覆盖全员普及。具体开课规模与安排，可与商务团队沟通确认。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "提效服务从哪里切入最合适？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议先诊断、再落地：先通过咨询盘点流程、找出最耗时的环节，再用自研系统与 AI 助理承载高频场景，试点验证后扩大范围，控制一次性投入风险。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Agent 定制需要多长时间？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "取决于场景复杂度与知识库准备度。FDE 现场共创按五步法推进，一般先以试点场景小步快跑，见效后再扩大范围，降低一次性投入风险。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "与市面上 AI 课程有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "市面课程多停留在「教工具」；信朴科技提供的是咨询 + 培训 + 自研系统 + Agent 定制的完整闭环，课程内容与企业业务场景结合，自研产品承载流程，学完能落地、落地有结果。"
+      }
+    }
+  ]
+}
+</script>
+
 <details class="faq-item" open>
 <summary class="faq-q">信朴科技的服务适合哪些企业？</summary>
 <div class="faq-a">

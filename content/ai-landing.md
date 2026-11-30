@@ -887,6 +887,56 @@ section,.pain-card,.prod-card,.layer-card,.why-card,.flow-step,.model-card,.case
 </div>
 
 <div class="faq-list">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.xomaps.com/ai-landing.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "多久能看到落地效果？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "取决于场景复杂度与知识准备度。信朴科技采用试点先行、小步快跑的方式，先选择一个完整场景做出可见成果，见效后再逐步扩大范围。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Agent 能处理我们的真实业务吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。FDE 使用客户的真实业务数据与流程搭建并验证原型，先解决一个完整问题，确认有效后再推广到更多岗位。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "落地前需要先建好知识库吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一定。信朴科技会先做知识盘点，判断现有资料能否支撑场景；知识库建设本身也是落地服务的一环，可以一并规划、分步推进。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "落地之后怎么持续运营？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "信朴科技会完成使用说明、维护方式与迭代机制的交接，并培训内部团队持续运营；如需深化，可衔接企业 AI 咨询的内化体系建设服务。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "与直接买软件或招人有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "买软件是「买工具」，招人是「加人手」；信朴科技提供的是「诊断 + 建设 + 内化」的方法与交付，帮企业把 AI 用进真实业务，并把能力沉淀给自己团队。"
+      }
+    }
+  ]
+}
+</script>
+
 <details class="faq-item" open>
 <summary class="faq-q">多久能看到落地效果？</summary>
 <div class="faq-a">

@@ -770,6 +770,56 @@ body{background:linear-gradient(135deg,#eaf2fc 0%,#ffffff 25%,#f0f6fc 50%,#fffff
 </div>
 
 <div class="faq-list">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.xomaps.com/cloud.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "软件是自研的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "是的。信朴科技的软件产品为自研产品，产权自有，按需求交付，合同、发票、售后服务均有保障。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能拿到更优惠的价格吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "软件产权自有、按需求交付，报价透明、统一对账；具体价格与优惠以双方商务确认为准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "已有自建机房或其他云平台，能迁移吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。信朴科技提供现状评估、迁移方案、数据迁移与验证切换服务，五步法平滑过渡、业务停摆时间最小化；迁移后持续做成本与性能优化。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "安全与合规如何保障？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "提供 DDoS 高防、Web 应用防火墙、主机安全、SSL 证书与数据加密等能力；可按需配合等保测评支持与日志审计，满足行业合规要求。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "服务范围覆盖哪些地区？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公司位于广州，可服务华南及全国客户；大型项目可安排现场支持，日常通过远程协作与工单体系保障，响应及时。"
+      }
+    }
+  ]
+}
+</script>
+
 <details class="faq-item" open>
 <summary class="faq-q">软件是自研的吗？</summary>
 <div class="faq-a">
