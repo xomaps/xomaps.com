@@ -12,7 +12,7 @@ summaryLength = 120
   phone = "18926108189"
   email = "sales@xomaps.com"
   address = "广州市天河区金穗路1号邦华广场5楼"
-  icp = "粤ICP备2025388824号"
+  icp = "粤ICP备2026198911号-1"
 
 [markup.goldmark.renderer]
   unsafe = true
