@@ -364,7 +364,7 @@ section{padding:72px 0}
 <div id="page-loader">
 <div class="loader-bg-blob"></div>
 <div class="loader-inner">
-<div class="loader-logo"><img src="/assets/img/brand/xomaps-logo-temp.png" alt="信朴科技"></div>
+<div class="loader-logo"><img src="/assets/img/brand/xomaps-logo.svg" alt="信朴科技 Xomaps"></div>
 <div class="loader-slogan">企业 AI 能力建设与应用落地服务商</div>
 <div class="loader-brand">信朴科技 <span class="em">XOMAPS<sup></sup></span></div>
 <div class="loader-progress"><div class="bar"></div></div>
