@@ -46,7 +46,7 @@ a{color:inherit;text-decoration:none}
 
 .hero{
 position:relative;margin-top:50px;min-height:520px;padding:100px 0 56px;
-background:#eaf2fc url(/assets/img/20260814/ban3.png) center/cover no-repeat;overflow:hidden;
+background:#eaf2fc url(/assets/img/banner/ban3.png) center/cover no-repeat;overflow:hidden;
 }
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.85) 0%,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 75%);pointer-events:none}
 .hero .wrap{position:relative;z-index:2}
