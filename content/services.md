@@ -54,7 +54,7 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px;position:relative;z-index:2}
 
 /* ===== Hero ===== */
-.hero{position:relative;padding:100px 0 56px;min-height:520px;overflow:hidden;background:#eaf2fc url(/assets/img/20260814/ban1.png) center/cover no-repeat}
+.hero{position:relative;padding:100px 0 56px;min-height:520px;overflow:hidden;background:#eaf2fc url(/assets/img/banner/ban1.png) center/cover no-repeat}
 .hero-inner{max-width:960px}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11.5px;color:var(--brand);font-weight:600;margin-bottom:32px;letter-spacing:.18em;text-transform:uppercase}
 .hero-eyebrow .line{width:40px;height:1px;background:linear-gradient(90deg,var(--brand),transparent)}
@@ -351,7 +351,7 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-img">
 <span class="prod-cat">AI · 综合</span>
 <span class="prod-num">01</span>
-<img src="/assets/img/20260814/ban1.png" alt="AI提效" loading="lazy">
+<img src="/assets/img/banner/ban1.png" alt="AI提效" loading="lazy">
 </div>
 <div class="prod-body">
 <h3 class="prod-name">AI 提效</h3>
@@ -403,7 +403,7 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-img">
 <span class="prod-cat">AI · 落地</span>
 <span class="prod-num">03</span>
-<img src="/assets/img/20260814/ban3.png" alt="AI落地" loading="lazy">
+<img src="/assets/img/banner/ban3.png" alt="AI落地" loading="lazy">
 </div>
 <div class="prod-body">
 <h3 class="prod-name">AI 落地</h3>
@@ -453,7 +453,7 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-img">
 <span class="prod-cat">AI · Agent</span>
 <span class="prod-num">05</span>
-<img src="/assets/img/20260814/ban2.png" alt="Agent定制" loading="lazy">
+<img src="/assets/img/banner/ban2.png" alt="Agent定制" loading="lazy">
 </div>
 <div class="prod-body">
 <h3 class="prod-name">Agent 定制</h3>
@@ -478,7 +478,7 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-img">
 <span class="prod-cat">开放 · 生态</span>
 <span class="prod-num">06</span>
-<img src="/assets/img/20260814/ban1.png" alt="开放接口与生态接入" loading="lazy">
+<img src="/assets/img/banner/ban1.png" alt="开放接口与生态接入" loading="lazy">
 </div>
 <div class="prod-body">
 <h3 class="prod-name">开放接口与生态接入</h3>
@@ -503,7 +503,7 @@ padding:32px;backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:2
 <div class="prod-img">
 <span class="prod-cat">授权 · 订阅</span>
 <span class="prod-num">07</span>
-<img src="/assets/img/20260814/ban2.png" alt="软件授权与订阅" loading="lazy">
+<img src="/assets/img/banner/ban2.png" alt="软件授权与订阅" loading="lazy">
 </div>
 <div class="prod-body">
 <h3 class="prod-name">软件授权与订阅</h3>

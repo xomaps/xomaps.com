@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}
 .btn-ghost:hover{border-color:var(--text);color:var(--text)}
 .btn-lg{padding:12px 32px;font-size:15px}
 
-.hero{position:relative;margin-top:50px;min-height:520px;padding:100px 0 56px;background:#eaf2fc url(/assets/img/20260814/ban3.png) center/cover no-repeat;overflow:hidden}
+.hero{position:relative;margin-top:50px;min-height:520px;padding:100px 0 56px;background:#eaf2fc url(/assets/img/banner/ban3.png) center/cover no-repeat;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.85) 0%,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 75%);pointer-events:none}
 .hero .wrap{position:relative;z-index:2}
 #fluid-wrap{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;mix-blend-mode:multiply}

@@ -52,7 +52,7 @@ position:relative;
 margin-top:50px;
 min-height:520px;
 padding:100px 0 56px;
-background:#eaf2fc url(/assets/img/20260814/ban3.png) center/cover no-repeat;
+background:#eaf2fc url(/assets/img/banner/ban3.png) center/cover no-repeat;
 overflow:hidden;
 }
 .hero::after{
