@@ -81,15 +81,15 @@ background:linear-gradient(105deg,rgba(255,255,255,.92) 0%,rgba(255,255,255,.78)
 .hero-eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:11.5px;color:var(--brand);font-weight:600;margin-bottom:26px;letter-spacing:.16em;text-transform:uppercase}
 .hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:dotBlink 2s ease-in-out infinite}
 @keyframes dotBlink{0%,100%{opacity:1}50%{opacity:.4}}
-.hero h1{font-size:clamp(36px,5.2vw,46px);line-height:1.14;font-weight:800;letter-spacing:-.03em;margin-bottom:24px;color:var(--ink)}
-.hero h1 .line1,.hero h1 .line2{display:block}
-.hero h1 .line2{background:linear-gradient(135deg,#1e4ca8 0%,#1d4ed8 60%,#3b82f6 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero h1,.hero .hero-title{font-size:clamp(36px,5.2vw,46px);line-height:1.14;font-weight:800;letter-spacing:-.03em;margin-bottom:24px;color:var(--ink)}
+.hero h1 .line1,.hero h1 .line2,.hero .hero-title .line1,.hero .hero-title .line2{display:block}
+.hero h1 .line2,.hero .hero-title .line2{background:linear-gradient(135deg,#1e4ca8 0%,#1d4ed8 60%,#3b82f6 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .hero .sub{font-size:clamp(15px,1.2vw,16.5px);line-height:1.9;color:var(--text-2);max-width:640px;margin-bottom:28px;font-weight:400}
 .hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:38px}
 .hero-chips span{font-size:12.5px;font-weight:500;padding:6px 15px;border-radius:100px;background:rgba(255,255,255,.75);border:1px solid var(--border);color:var(--text-2);backdrop-filter:blur(8px);transition:all .3s}
 .hero-chips span:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
-.hero-slide.active .hero-eyebrow,.hero-slide.active h1,.hero-slide.active .sub,.hero-slide.active .hero-chips,.hero-slide.active .hero-cta{animation:heroUp .9s cubic-bezier(.22,1,.36,1) both}
-.hero-slide.active h1{animation-delay:.1s}
+.hero-slide.active .hero-eyebrow,.hero-slide.active h1,.hero-slide.active .hero-title,.hero-slide.active .sub,.hero-slide.active .hero-chips,.hero-slide.active .hero-cta{animation:heroUp .9s cubic-bezier(.22,1,.36,1) both}
+.hero-slide.active h1,.hero-slide.active .hero-title{animation-delay:.1s}
 .hero-slide.active .sub{animation-delay:.2s}
 .hero-slide.active .hero-chips{animation-delay:.3s}
 .hero-slide.active .hero-cta{animation-delay:.4s}
@@ -388,7 +388,7 @@ section{padding:72px 0}
 <div class="bg"></div>
 <div class="wrap" style="padding-top:140px;">
 <div class="hero-eyebrow"><span class="dot"></span>依托自研底座的企业 AI 服务</div>
-<h1><span class="line1">不只是培训，</span><span class="line2">更是让 AI 落进业务流程</span></h1>
+<div class="hero-title"><span class="line1">不只是培训，</span><span class="line2">更是让 AI 落进业务流程</span></div>
 <p class="sub">从场景诊断到 Agent 定制，从 AI 原生研发方法到组织内化，信朴科技以自研系统的真实运行经验，陪企业完成 AI 落地的每一步。</p>
 <div class="hero-chips"><span>AI 落地咨询</span><span>Agent 定制</span><span>AI 原生研发与培训</span><span>FDE 现场共创</span></div>
 <div class="hero-cta"><a href="/ai-landing.html" class="btn btn-accent btn-lg">落地路径</a><a href="/ai-training.html" class="btn btn-ghost btn-lg">AI 研发与培训</a></div>
@@ -398,7 +398,7 @@ section{padding:72px 0}
 <div class="bg"></div>
 <div class="wrap" style="padding-top:140px;">
 <div class="hero-eyebrow"><span class="dot"></span>自研 SaaS · 私有化部署 · 双形态交付</div>
-<h1><span class="line1">云 + AI 一体化，</span><span class="line2">让企业少走弯路</span></h1>
+<div class="hero-title"><span class="line1">云 + AI 一体化，</span><span class="line2">让企业少走弯路</span></div>
 <p class="sub">依托自研软件底座与私有化交付能力，结合 AI 落地咨询与实施，帮助企业建设安全、可扩展、产权自主的数字化底座。</p>
 <div class="hero-chips"><span>私有化部署</span><span>全包交付</span><span>云市场上架</span><span>企微应用上架</span></div>
 <div class="hero-cta"><a href="/cloud.html" class="btn btn-accent btn-lg">私有化部署</a><a href="tel:18926108189" class="btn btn-ghost btn-lg">咨询报价</a></div>
